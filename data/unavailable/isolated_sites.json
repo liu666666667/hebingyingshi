@@ -49,6 +49,126 @@
     "group": "其他"
   },
   {
+    "key": "c005",
+    "name": "madouse麻豆視頻",
+    "type": 1,
+    "api": "http://madouse.la/api.php/provide/vod/",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": "",
+    "group": "采集源",
+    "_source": "xiongjian83/TvBox"
+  },
+  {
+    "key": "c009",
+    "name": "★91麻豆②(直连)",
+    "type": 1,
+    "api": "http://bt4.cc/api.php/provide/vod/from/mdm3u8/",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": "",
+    "group": "采集源",
+    "_source": "qist/tvbox"
+  },
+  {
+    "key": "c010",
+    "name": "🦄黄色仓库(旧)｜🔞",
+    "type": 1,
+    "api": "https://hsckzy.vip/api.php/provide/vod/",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": "",
+    "group": "采集源",
+    "_source": "cluntop/tvbox"
+  },
+  {
+    "key": "c018",
+    "name": "91md麻豆視頻",
+    "type": 1,
+    "api": "http://91md.me/api.php/provide/vod/",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": "",
+    "group": "采集源",
+    "_source": "xiongjian83/TvBox"
+  },
+  {
+    "key": "c019",
+    "name": "91md91麻豆",
+    "type": 1,
+    "api": "https://91md.me/api.php/provide/vod/",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": "",
+    "group": "采集源",
+    "_source": "xiongjian83/TvBox"
+  },
+  {
+    "key": "c020",
+    "name": "91md91麻豆",
+    "type": 1,
+    "api": "https://91md.me/api.php/provide/vod/at/json",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": "",
+    "group": "采集源",
+    "_source": "xiongjian83/TvBox"
+  },
+  {
+    "key": "c026",
+    "name": "🦄lsb资源｜🔞",
+    "type": 1,
+    "api": "https://apilsbzy1.com/api.php/provide/vod/",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": "",
+    "group": "采集源",
+    "_source": "cluntop/tvbox"
+  },
+  {
+    "key": "c233",
+    "name": "🦄桃花资源｜🔞",
+    "type": 1,
+    "api": "https://thzy1.me/api.php/provide/vod/",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": "",
+    "group": "采集源",
+    "_source": "cluntop/tvbox"
+  },
+  {
+    "key": "c234",
+    "name": "🦄国产资源｜🔞",
+    "type": 1,
+    "api": "https://fqzy.me//api.php/provide/vod/?ac=list",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": "",
+    "group": "采集源",
+    "_source": "cluntop/tvbox"
+  },
+  {
+    "key": "c335",
+    "name": "🚀精东",
+    "type": 1,
+    "api": "http://chujia.cc/api.php/provide/vod/from/m3u8/",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": "",
+    "group": "采集源",
+    "_source": "dlgt7/TVbox-interface"
+  },
+  {
     "key": "py_porn",
     "name": "肉视频[py]",
     "type": 3,
@@ -93,5 +213,21 @@
     "quickSearch": 1,
     "filterable": 1,
     "ext": "https://clun.top/proxy"
+  },
+  {
+    "key": "91",
+    "name": "91麻豆|AV",
+    "type": 1,
+    "api": "https://91md.me/api.php/provide/vod/",
+    "searchable": 1,
+    "changeable": 1
+  },
+  {
+    "key": "麻豆",
+    "name": "麻豆视频|AV",
+    "type": 1,
+    "api": "http://www.madouse.la/api.php/provide/vod/",
+    "searchable": 1,
+    "changeable": 1
   }
 ]
