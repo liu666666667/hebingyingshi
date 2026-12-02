@@ -112,5 +112,11 @@
     "name": "",
     "reason": "fail_streak",
     "last_ok": null
+  },
+  {
+    "key": "raw.githubusercontent.com/YiMing918/ym-tvbox/main/tvbox-categories.json",
+    "name": "raw.githubusercontent.com/YiMing918/ym-tvbox/main/tvbox-categori",
+    "reason": "image-spider",
+    "last_ok": null
   }
 ]

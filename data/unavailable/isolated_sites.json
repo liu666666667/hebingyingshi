@@ -49,124 +49,208 @@
     "group": "其他"
   },
   {
-    "key": "c005",
-    "name": "madouse麻豆視頻",
+    "key": "c012",
+    "name": "桃花 - NSFW",
     "type": 1,
-    "api": "http://madouse.la/api.php/provide/vod/",
+    "api": "https://thzy1.me/api.php/provide/vod",
     "searchable": 1,
     "quickSearch": 1,
     "filterable": 1,
     "ext": "",
-    "group": "采集源",
-    "_source": "xiongjian83/TvBox"
+    "group": "采集源"
   },
   {
-    "key": "c009",
-    "name": "★91麻豆②(直连)",
+    "key": "c015",
+    "name": "白嫖 - NSFW",
     "type": 1,
-    "api": "http://bt4.cc/api.php/provide/vod/from/mdm3u8/",
+    "api": "https://www.kxgav.com/api/json.php",
     "searchable": 1,
     "quickSearch": 1,
     "filterable": 1,
     "ext": "",
-    "group": "采集源",
-    "_source": "qist/tvbox"
+    "group": "采集源"
   },
   {
-    "key": "c010",
-    "name": "🦄黄色仓库(旧)｜🔞",
+    "key": "c054",
+    "name": "黄AVZY - NSFW",
     "type": 1,
-    "api": "https://hsckzy.vip/api.php/provide/vod/",
+    "api": "https://www.pgxdy.com/api/json.php",
     "searchable": 1,
     "quickSearch": 1,
     "filterable": 1,
     "ext": "",
-    "group": "采集源",
-    "_source": "cluntop/tvbox"
+    "group": "采集源"
   },
   {
-    "key": "c018",
-    "name": "91md麻豆視頻",
+    "key": "c075",
+    "name": "美少女 - NSFW",
+    "type": 1,
+    "api": "https://www.msnii.com/api/json.php",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": "",
+    "group": "采集源"
+  },
+  {
+    "key": "c134",
+    "name": "小鸡 - NSFW",
+    "type": 1,
+    "api": "https://api.xiaojizy.live/provide/vod",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": "",
+    "group": "采集源"
+  },
+  {
+    "key": "c201",
+    "name": "91麻豆",
     "type": 1,
     "api": "http://91md.me/api.php/provide/vod/",
     "searchable": 1,
     "quickSearch": 1,
     "filterable": 1,
     "ext": "",
-    "group": "采集源",
-    "_source": "xiongjian83/TvBox"
+    "group": "采集源"
   },
   {
-    "key": "c019",
-    "name": "91md91麻豆",
+    "key": "c204",
+    "name": "成人06",
+    "type": 1,
+    "api": "http://apilj.com/api.php/provide/vod/at/json/",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": "",
+    "group": "采集源",
+    "orientation": "横屏",
+    "resolution": "1280x720"
+  },
+  {
+    "key": "c205",
+    "name": "杏吧 - NSFW",
+    "type": 1,
+    "api": "https://xingba222.com/api.php/provide/vod",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": "",
+    "group": "采集源"
+  },
+  {
+    "key": "c206",
+    "name": "森林 - NSFW",
+    "type": 1,
+    "api": "https://beiyong.slapibf.com/api.php/provide/vod",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": "",
+    "group": "采集源"
+  },
+  {
+    "key": "c211",
+    "name": "🔞玉兔",
+    "type": 1,
+    "api": "https://apiyutu.com/api.php/provide/vod/?ac=list",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": "",
+    "group": "采集源"
+  },
+  {
+    "key": "c212",
+    "name": "· *麻豆视频2",
+    "type": 1,
+    "api": "https://madouse.la/api.php/provide/vod/",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": "",
+    "group": "采集源"
+  },
+  {
+    "key": "c214",
+    "name": "麻豆 | 采集",
     "type": 1,
     "api": "https://91md.me/api.php/provide/vod/",
     "searchable": 1,
     "quickSearch": 1,
     "filterable": 1,
     "ext": "",
-    "group": "采集源",
-    "_source": "xiongjian83/TvBox"
+    "group": "采集源"
   },
   {
-    "key": "c020",
-    "name": "91md91麻豆",
+    "key": "c216",
+    "name": "🔞奥斯卡",
     "type": 1,
-    "api": "https://91md.me/api.php/provide/vod/at/json",
+    "api": "https://aosikazy.com/api.php/provide/vod/?ac=list",
     "searchable": 1,
     "quickSearch": 1,
     "filterable": 1,
     "ext": "",
     "group": "采集源",
-    "_source": "xiongjian83/TvBox"
-  },
-  {
-    "key": "c026",
-    "name": "🦄lsb资源｜🔞",
-    "type": 1,
-    "api": "https://apilsbzy1.com/api.php/provide/vod/",
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "ext": "",
-    "group": "采集源",
-    "_source": "cluntop/tvbox"
+    "orientation": "竖屏",
+    "resolution": "1280x2276"
   },
   {
     "key": "c233",
-    "name": "🦄桃花资源｜🔞",
+    "name": "大地 - NSFW",
     "type": 1,
-    "api": "https://thzy1.me/api.php/provide/vod/",
+    "api": "https://dadiapi.com/feifei",
     "searchable": 1,
     "quickSearch": 1,
     "filterable": 1,
     "ext": "",
-    "group": "采集源",
-    "_source": "cluntop/tvbox"
+    "group": "采集源"
   },
   {
-    "key": "c234",
-    "name": "🦄国产资源｜🔞",
+    "key": "c236",
+    "name": "成人23",
     "type": 1,
-    "api": "https://fqzy.me//api.php/provide/vod/?ac=list",
+    "api": "https://kkzy.me/api.php/provide/vod/",
     "searchable": 1,
     "quickSearch": 1,
     "filterable": 1,
     "ext": "",
-    "group": "采集源",
-    "_source": "cluntop/tvbox"
+    "group": "采集源"
   },
   {
-    "key": "c335",
-    "name": "🚀精东",
+    "key": "c237",
+    "name": "成人27",
     "type": 1,
-    "api": "http://chujia.cc/api.php/provide/vod/from/m3u8/",
+    "api": "https://api.apilyzy.com/api.php/provide/vod/",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": "",
+    "group": "采集源"
+  },
+  {
+    "key": "c244",
+    "name": "老色逼 - NSFW",
+    "type": 1,
+    "api": "https://apilsbzy1.com/api.php/provide/vod",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": "",
+    "group": "采集源"
+  },
+  {
+    "key": "c248",
+    "name": "豆豆 - NSFW",
+    "type": 1,
+    "api": "https://api.douapi.cc/api.php/provide/vod",
     "searchable": 1,
     "quickSearch": 1,
     "filterable": 1,
     "ext": "",
     "group": "采集源",
-    "_source": "dlgt7/TVbox-interface"
+    "orientation": "竖屏",
+    "resolution": "720x978"
   },
   {
     "key": "py_porn",
@@ -203,16 +287,6 @@
     "api": "https://clun.top/py/18.py",
     "order_num": 5,
     "ext": ""
-  },
-  {
-    "key": "麻豆视频",
-    "name": "麻豆 | 采集",
-    "type": 1,
-    "api": "https://91md.me/api.php/provide/vod/",
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "ext": "https://clun.top/proxy"
   },
   {
     "key": "91",
