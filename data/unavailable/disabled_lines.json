@@ -114,6 +114,12 @@
     "last_ok": null
   },
   {
+    "key": "raw.githubusercontent.com/niubihu1/tvbox/main/tv8.json",
+    "name": "raw.githubusercontent.com/niubihu1/tvbox/main/tv8.json",
+    "reason": "fail_streak",
+    "last_ok": null
+  },
+  {
     "key": "raw.githubusercontent.com/YiMing918/ym-tvbox/main/tvbox-categories.json",
     "name": "raw.githubusercontent.com/YiMing918/ym-tvbox/main/tvbox-categori",
     "reason": "image-spider",
