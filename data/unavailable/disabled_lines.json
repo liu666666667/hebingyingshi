@@ -124,5 +124,11 @@
     "name": "raw.githubusercontent.com/YiMing918/ym-tvbox/main/tvbox-categori",
     "reason": "image-spider",
     "last_ok": null
+  },
+  {
+    "key": "gitee.com/flybywind2021/tvbox-config/raw/main/config.json",
+    "name": "gitee.com/flybywind2021/tvbox-config/raw/main/config.json",
+    "reason": "image-spider",
+    "last_ok": null
   }
 ]
