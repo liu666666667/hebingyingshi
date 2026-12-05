@@ -1,5 +1,13 @@
 [
   {
+    "key": "live",
+    "name": "💻电视直播",
+    "type": 3,
+    "api": "https://gh.halonice.com/https://github.com/c120487/00/raw/main/api/直播转点播.js",
+    "ext": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/Peter1$https://ghproxy.com/https://raw.githubusercontent.com/c120487/00/main/00live05151.txt#Peter2$https://ghproxy.com/https://raw.githubusercontent.com/c120487/00/main/00live05152.txt#Peter3$https://ghproxy.com/https://raw.githubusercontent.com/c120487/00/main/00live05153.txt#FongMi$https://ghproxy.com/https://raw.githubusercontent.com/FongMi/CatVodSpider/main/txt/adult.txt#Gaotian$https://ghproxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/listx.txt",
+    "group": "其他"
+  },
+  {
     "key": "51短剧",
     "name": "🦋 [成人短剧]51短剧.py｜🔞",
     "type": 3,
@@ -27,14 +35,6 @@
     "group": "短剧"
   },
   {
-    "key": "live",
-    "name": "💻电视直播",
-    "type": 3,
-    "api": "https://gh.halonice.com/https://github.com/c120487/00/raw/main/api/直播转点播.js",
-    "ext": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/Peter1$https://ghproxy.com/https://raw.githubusercontent.com/c120487/00/main/00live05151.txt#Peter2$https://ghproxy.com/https://raw.githubusercontent.com/c120487/00/main/00live05152.txt#Peter3$https://ghproxy.com/https://raw.githubusercontent.com/c120487/00/main/00live05153.txt#FongMi$https://ghproxy.com/https://raw.githubusercontent.com/FongMi/CatVodSpider/main/txt/adult.txt#Gaotian$https://ghproxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/listx.txt",
-    "group": "其他"
-  },
-  {
     "key": "5005075157250987989",
     "name": "aliluya1977 [快]",
     "type": 3,
@@ -49,216 +49,40 @@
     "group": "其他"
   },
   {
-    "name": "美少女 - NSFW",
-    "api": "https://www.msnii.com/api/json.php",
-    "group": "采集源",
-    "key": "c178",
-    "type": 1,
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "ext": ""
-  },
-  {
-    "name": "91麻豆",
-    "api": "http://91md.me/api.php/provide/vod/",
-    "group": "采集源",
-    "key": "c190",
-    "type": 1,
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "ext": ""
-  },
-  {
-    "name": "白嫖 - NSFW",
-    "api": "https://www.kxgav.com/api/json.php",
-    "group": "采集源",
-    "key": "c198",
-    "type": 1,
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "ext": ""
-  },
-  {
-    "name": "桃花 - NSFW",
-    "api": "https://thzy1.me/api.php/provide/vod",
-    "group": "采集源",
-    "key": "c205",
-    "type": 1,
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "ext": ""
-  },
-  {
-    "name": "🔞玉兔",
-    "api": "https://apiyutu.com/api.php/provide/vod/?ac=list",
-    "group": "采集源",
-    "key": "c206",
-    "type": 1,
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "ext": "",
-    "orientation": "横屏",
-    "resolution": "720x406"
-  },
-  {
-    "name": "豆豆 - NSFW",
-    "api": "https://api.douapi.cc/api.php/provide/vod",
-    "group": "采集源",
-    "key": "c213",
-    "type": 1,
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "ext": "",
-    "orientation": "横屏",
-    "resolution": "720x406"
-  },
-  {
-    "name": "老色逼 - NSFW",
-    "api": "https://apilsbzy1.com/api.php/provide/vod",
-    "group": "采集源",
-    "key": "c215",
-    "type": 1,
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "ext": "",
-    "orientation": "横屏",
-    "resolution": "720x408"
-  },
-  {
-    "name": "森林 - NSFW",
-    "api": "https://beiyong.slapibf.com/api.php/provide/vod",
-    "group": "采集源",
-    "key": "c217",
-    "type": 1,
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "ext": "",
-    "orientation": "横屏",
-    "resolution": "1920x1080"
-  },
-  {
-    "name": "杏吧 - NSFW",
-    "api": "https://xingba222.com/api.php/provide/vod",
-    "group": "采集源",
-    "key": "c218",
-    "type": 1,
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "ext": "",
-    "orientation": "横屏",
-    "resolution": "1280x720"
-  },
-  {
-    "name": "黄AVZY - NSFW",
-    "api": "https://www.pgxdy.com/api/json.php",
-    "group": "采集源",
-    "key": "c219",
-    "type": 1,
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "ext": ""
-  },
-  {
-    "name": "🔞奥斯卡",
-    "api": "https://aosikazy.com/api.php/provide/vod/?ac=list",
-    "group": "采集源",
-    "key": "c221",
-    "type": 1,
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "ext": "",
-    "orientation": "横屏",
-    "resolution": "1280x720"
-  },
-  {
-    "name": "成人06",
-    "api": "http://apilj.com/api.php/provide/vod/at/json/",
-    "group": "采集源",
-    "key": "c223",
-    "type": 1,
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "ext": "",
-    "orientation": "横屏",
-    "resolution": "1280x720"
-  },
-  {
-    "name": "小鸡 - NSFW",
-    "api": "https://api.xiaojizy.live/provide/vod",
-    "group": "采集源",
-    "key": "c227",
-    "type": 1,
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "ext": ""
-  },
-  {
+    "key": "c017",
     "name": "麻豆 | 采集",
+    "type": 1,
     "api": "https://91md.me/api.php/provide/vod/",
-    "group": "采集源",
-    "key": "c241",
-    "type": 1,
     "searchable": 1,
     "quickSearch": 1,
     "filterable": 1,
-    "ext": ""
+    "ext": "",
+    "group": "采集源",
+    "_source": "cluntop/tvbox"
   },
   {
-    "name": "· *麻豆视频2",
-    "api": "https://madouse.la/api.php/provide/vod/",
-    "group": "采集源",
-    "key": "c243",
+    "key": "c029",
+    "name": "成人06",
     "type": 1,
+    "api": "http://apilj.com/api.php/provide/vod/at/json/",
     "searchable": 1,
     "quickSearch": 1,
     "filterable": 1,
-    "ext": ""
+    "ext": "",
+    "group": "采集源",
+    "_source": "qist/tvbox"
   },
   {
-    "name": "大地 - NSFW",
-    "api": "https://dadiapi.com/feifei",
-    "group": "采集源",
-    "key": "c247",
+    "key": "c030",
+    "name": "91麻豆",
     "type": 1,
+    "api": "http://91md.me/api.php/provide/vod/",
     "searchable": 1,
     "quickSearch": 1,
     "filterable": 1,
-    "ext": ""
-  },
-  {
-    "name": "成人23",
-    "api": "https://kkzy.me/api.php/provide/vod/",
+    "ext": "",
     "group": "采集源",
-    "key": "c250",
-    "type": 1,
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "ext": ""
-  },
-  {
-    "name": "成人27",
-    "api": "https://api.apilyzy.com/api.php/provide/vod/",
-    "group": "采集源",
-    "key": "c251",
-    "type": 1,
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "ext": ""
+    "_source": "qist/tvbox"
   },
   {
     "key": "py_porn",
@@ -294,6 +118,116 @@
     "filterable": 1,
     "api": "https://clun.top/py/18.py",
     "order_num": 5,
+    "ext": ""
+  },
+  {
+    "key": "c028",
+    "name": "🔞玉兔",
+    "type": 1,
+    "api": "https://apiyutu.com/api.php/provide/vod/?ac=list",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": ""
+  },
+  {
+    "key": "c032",
+    "name": "🔞老色逼",
+    "type": 1,
+    "api": "https://apilsbzy1.com/api.php/provide/vod/?ac=list",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": ""
+  },
+  {
+    "key": "c033",
+    "name": "🔞奥斯卡",
+    "type": 1,
+    "api": "https://aosikazy.com/api.php/provide/vod/?ac=list",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": ""
+  },
+  {
+    "key": "c035",
+    "name": "🔞155",
+    "type": 1,
+    "api": "https://155api.com/api.php/provide/vod/?ac=list",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": ""
+  },
+  {
+    "key": "c036",
+    "name": "🔞滴滴资源",
+    "type": 1,
+    "api": "https://api.ddapi.cc/api.php/provide/vod/?ac=list",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": ""
+  },
+  {
+    "key": "c048",
+    "name": "· *麻豆视频2",
+    "type": 1,
+    "api": "https://madouse.la/api.php/provide/vod/",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": ""
+  },
+  {
+    "key": "c051",
+    "name": "白嫖 - NSFW",
+    "type": 1,
+    "api": "https://www.kxgav.com/api/json.php",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": ""
+  },
+  {
+    "key": "c052",
+    "name": "豆豆 - NSFW",
+    "type": 1,
+    "api": "https://api.douapi.cc/api.php/provide/vod",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": ""
+  },
+  {
+    "key": "c053",
+    "name": "桃花 - NSFW",
+    "type": 1,
+    "api": "https://thzy1.me/api.php/provide/vod",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": ""
+  },
+  {
+    "key": "c054",
+    "name": "美少女 - NSFW",
+    "type": 1,
+    "api": "https://www.msnii.com/api/json.php",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": ""
+  },
+  {
+    "key": "c056",
+    "name": "黄AVZY - NSFW",
+    "type": 1,
+    "api": "https://www.pgxdy.com/api/json.php",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
     "ext": ""
   },
   {
