@@ -1,5 +1,179 @@
 [
   {
+    "key": "zpyp006",
+    "name": "2048成人短剧",
+    "type": 3,
+    "api": "https://py805.ystv.top/port/p006.py",
+    "searchable": 1,
+    "quickSearch": 1,
+    "changeable": 0,
+    "group": "短剧"
+  },
+  {
+    "key": "zpyp090",
+    "name": "[短剧]51短剧🔞",
+    "type": 3,
+    "api": "https://py805.ystv.top/port/p090.py",
+    "searchable": 1,
+    "quickSearch": 1,
+    "changeable": 0,
+    "group": "短剧"
+  },
+  {
+    "key": "zpyp091",
+    "name": "[短剧]一抖阁🔞",
+    "type": 3,
+    "api": "https://py805.ystv.top/port/p091.py",
+    "searchable": 1,
+    "quickSearch": 1,
+    "changeable": 0,
+    "group": "短剧"
+  },
+  {
+    "key": "zpyp092",
+    "name": "[短剧]狂飙短剧🔞",
+    "type": 3,
+    "api": "https://py805.ystv.top/port/p092.py",
+    "searchable": 1,
+    "quickSearch": 1,
+    "changeable": 0,
+    "group": "短剧"
+  },
+  {
+    "key": "zpyp093",
+    "name": "[短剧]黄豆短剧🔞",
+    "type": 3,
+    "api": "https://py805.ystv.top/port/p093.py",
+    "searchable": 1,
+    "quickSearch": 1,
+    "changeable": 0,
+    "group": "短剧"
+  },
+  {
+    "key": "zpyp187",
+    "name": "夜社短剧（刁民）🔞",
+    "type": 3,
+    "api": "https://py805.ystv.top/port/p187.py",
+    "searchable": 1,
+    "quickSearch": 1,
+    "changeable": 0,
+    "group": "短剧"
+  },
+  {
+    "key": "zpyp273",
+    "name": "河马影视🔞",
+    "type": 3,
+    "api": "https://py805.ystv.top/port/p273.py",
+    "searchable": 1,
+    "quickSearch": 1,
+    "changeable": 0,
+    "group": "短剧"
+  },
+  {
+    "key": "zpyp400",
+    "name": "📺57短剧(免翻).py｜🔞",
+    "type": 3,
+    "api": "https://py805.ystv.top/port/p400.py",
+    "searchable": 1,
+    "quickSearch": 1,
+    "changeable": 0,
+    "group": "短剧"
+  },
+  {
+    "key": "zpyp475",
+    "name": "📺91成人短剧.py｜🔞",
+    "type": 3,
+    "api": "https://py805.ystv.top/port/p475.py",
+    "searchable": 1,
+    "quickSearch": 1,
+    "changeable": 0,
+    "group": "短剧"
+  },
+  {
+    "key": "zpyp535",
+    "name": "📺七猫短剧.py｜🔞",
+    "type": 3,
+    "api": "https://py805.ystv.top/port/p535.py",
+    "searchable": 1,
+    "quickSearch": 1,
+    "changeable": 0,
+    "group": "短剧"
+  },
+  {
+    "key": "zpyp544",
+    "name": "📺橙果短剧.py｜🔞",
+    "type": 3,
+    "api": "https://py805.ystv.top/port/p544.py",
+    "searchable": 1,
+    "quickSearch": 1,
+    "changeable": 0,
+    "group": "短剧"
+  },
+  {
+    "key": "zpyp468",
+    "name": "📺漫剧短剧.py｜🔞",
+    "type": 3,
+    "api": "https://py805.ystv.top/port/p468.py",
+    "searchable": 1,
+    "quickSearch": 1,
+    "changeable": 0,
+    "group": "短剧"
+  },
+  {
+    "key": "zpyp506",
+    "name": "📺禁果短剧.py｜🔞",
+    "type": 3,
+    "api": "https://py805.ystv.top/port/p506.py",
+    "searchable": 1,
+    "quickSearch": 1,
+    "changeable": 0,
+    "group": "短剧"
+  },
+  {
+    "key": "zpyp505",
+    "name": "📺野果短剧.py｜🔞",
+    "type": 3,
+    "api": "https://py805.ystv.top/port/p505.py",
+    "searchable": 1,
+    "quickSearch": 1,
+    "changeable": 0,
+    "group": "短剧"
+  },
+  {
+    "key": "zpyp534",
+    "name": "📺香蕉短剧.py｜🔞",
+    "type": 3,
+    "api": "https://py805.ystv.top/port/p534.py",
+    "searchable": 1,
+    "quickSearch": 1,
+    "changeable": 0,
+    "group": "短剧"
+  },
+  {
+    "key": "zpyp453",
+    "name": "📺黄果短剧.py｜🔞",
+    "type": 3,
+    "api": "https://py805.ystv.top/port/p453.py",
+    "searchable": 1,
+    "quickSearch": 1,
+    "changeable": 0,
+    "group": "短剧"
+  },
+  {
+    "key": "91dj",
+    "name": "📀91短剧🪜[🔞]",
+    "type": 3,
+    "api": "https://gh-proxy.org/raw.githubusercontent.com/natasha520/py/refs/heads/main/91%E7%9F%AD%E5%89%A7.py",
+    "group": "短剧"
+  },
+  {
+    "key": "青桔短剧",
+    "name": "📀青桔🪜[🔞]",
+    "type": 3,
+    "api": "https://gh-proxy.org/raw.githubusercontent.com/natasha520/py/refs/heads/main/%E9%9D%92%E6%A1%94%E7%9F%AD%E5%89%A7.py",
+    "group": "短剧"
+  },
+  {
     "key": "51短剧",
     "name": "🦋 [成人短剧]51短剧.py｜🔞",
     "type": 3,
@@ -35,6 +209,62 @@
     "group": "其他"
   },
   {
+    "key": "51吸瓜.py",
+    "name": "51吸瓜(py)",
+    "type": 3,
+    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/leiyou-li/PyramidStore/refs/heads/main/plugin/adult/51%E5%90%B8%E7%93%9C.py",
+    "searchable": 1,
+    "changeable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "playerType": 2,
+    "order_num": 0,
+    "ext": "",
+    "group": "其他"
+  },
+  {
+    "key": "Miss.py",
+    "name": "Miss(py)",
+    "type": 3,
+    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/leiyou-li/PyramidStore/refs/heads/main/plugin/adult/Miss.py",
+    "searchable": 1,
+    "changeable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "playerType": 2,
+    "order_num": 0,
+    "ext": "",
+    "group": "其他"
+  },
+  {
+    "key": "Xhm.py",
+    "name": "Xhm(py)",
+    "type": 3,
+    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/leiyou-li/PyramidStore/refs/heads/main/plugin/adult/Xhm.py",
+    "searchable": 1,
+    "changeable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "playerType": 2,
+    "order_num": 0,
+    "ext": "",
+    "group": "其他"
+  },
+  {
+    "key": "Xvd.py",
+    "name": "Xvd(py)",
+    "type": 3,
+    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/leiyou-li/PyramidStore/refs/heads/main/plugin/adult/Xvd.py",
+    "searchable": 1,
+    "changeable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "playerType": 2,
+    "order_num": 0,
+    "ext": "",
+    "group": "其他"
+  },
+  {
     "key": "5005075157250987989",
     "name": "aliluya1977 [快]",
     "type": 3,
@@ -46,6 +276,48 @@
       "health_score": 99.97,
       "latency_ms": 53
     },
+    "group": "其他"
+  },
+  {
+    "key": "浴火社APP.py",
+    "name": "浴火社APP(py)",
+    "type": 3,
+    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/leiyou-li/PyramidStore/refs/heads/main/plugin/adult/%E6%B5%B4%E7%81%AB%E7%A4%BEAPP.py",
+    "searchable": 1,
+    "changeable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "playerType": 2,
+    "order_num": 0,
+    "ext": "",
+    "group": "其他"
+  },
+  {
+    "key": "花都.py",
+    "name": "花都(py)",
+    "type": 3,
+    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/leiyou-li/PyramidStore/refs/heads/main/plugin/adult/%E8%8A%B1%E9%83%BD.py",
+    "searchable": 1,
+    "changeable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "playerType": 2,
+    "order_num": 0,
+    "ext": "",
+    "group": "其他"
+  },
+  {
+    "key": "香蕉APP.py",
+    "name": "香蕉APP(py)",
+    "type": 3,
+    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/leiyou-li/PyramidStore/refs/heads/main/plugin/adult/%E9%A6%99%E8%95%89APP.py",
+    "searchable": 1,
+    "changeable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "playerType": 2,
+    "order_num": 0,
+    "ext": "",
     "group": "其他"
   },
   {
