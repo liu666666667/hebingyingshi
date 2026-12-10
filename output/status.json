@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-09 07:50:58",
+  "updated_at": "2026-12-10 11:15:34",
   "repo": "liu666666667/hebingyingshi",
   "stats": {
-    "total_sites": 4521,
-    "stable_sites": 4334,
-    "trusted_lines": 12,
+    "total_sites": 4188,
+    "stable_sites": 3993,
+    "trusted_lines": 10,
     "discovered_lines": 76,
-    "blocked": 12979,
-    "isolated": 46,
-    "disabled": 22,
-    "live_channels": 9751,
-    "drop_pct": -29.4,
+    "blocked": 12849,
+    "isolated": 41,
+    "disabled": 23,
+    "live_channels": 9732,
+    "drop_pct": 7.4,
     "drop_alert": false,
     "first_run": false
   },
@@ -20,7 +20,7 @@
       "name": "老刘备",
       "tier": "trusted",
       "origin": "yscconfig",
-      "ok_days": 24,
+      "ok_days": 25,
       "sites": 234,
       "url": "https://raw.liucn.cc/box/m.json"
     },
@@ -28,7 +28,7 @@
       "name": "4K小盒子",
       "tier": "trusted",
       "origin": "yscconfig",
-      "ok_days": 24,
+      "ok_days": 25,
       "sites": 53,
       "url": "http://xhztv.top/4k.json"
     },
@@ -36,47 +36,31 @@
       "name": "小盒子单仓",
       "tier": "trusted",
       "origin": "yscconfig",
-      "ok_days": 24,
+      "ok_days": 25,
       "sites": 54,
       "url": "http://xhztv.top/xhz"
-    },
-    {
-      "name": "伦理接口",
-      "tier": "trusted",
-      "origin": "zhuiju",
-      "ok_days": 24,
-      "sites": 24,
-      "url": "http://47.96.82.41:5188/rose/18/xgg.json"
     },
     {
       "name": "摸鱼儿",
       "tier": "trusted",
       "origin": "zhuiju",
-      "ok_days": 24,
+      "ok_days": 25,
       "sites": 104,
       "url": "http://www.y456y.com"
     },
     {
-      "name": "无名",
+      "name": "伦理接口",
       "tier": "trusted",
       "origin": "zhuiju",
-      "ok_days": 24,
-      "sites": 104,
-      "url": "https://6800.kstore.vip/fish.json"
-    },
-    {
-      "name": "创享影视",
-      "tier": "trusted",
-      "origin": "zhuiju",
-      "ok_days": 23,
-      "sites": 5,
-      "url": "https://ys.cxkjg.cn/api/provide/tvbox"
+      "ok_days": 25,
+      "sites": 24,
+      "url": "http://47.96.82.41:5188/rose/18/xgg.json"
     },
     {
       "name": "影仓",
       "tier": "trusted",
       "origin": "zhuiju",
-      "ok_days": 24,
+      "ok_days": 25,
       "sites": 28,
       "url": "http://124.71.19.220/c/1"
     },
@@ -84,7 +68,7 @@
       "name": "",
       "tier": "trusted",
       "origin": "yingshicang",
-      "ok_days": 24,
+      "ok_days": 25,
       "sites": 192,
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/fantaiying/tv.json"
     },
@@ -92,7 +76,7 @@
       "name": "小盒子多仓",
       "tier": "trusted",
       "origin": "zhuiju",
-      "ok_days": 24,
+      "ok_days": 25,
       "sites": 423,
       "url": "http://xhztv.top/dc"
     },
@@ -100,7 +84,7 @@
       "name": "挺好分享多仓",
       "tier": "trusted",
       "origin": "yscconfig",
-      "ok_days": 24,
+      "ok_days": 25,
       "sites": 267,
       "url": "http://ztha.top/TVBox/GYCK.json"
     },
@@ -108,7 +92,7 @@
       "name": "拾光多仓",
       "tier": "trusted",
       "origin": "yscconfig",
-      "ok_days": 24,
+      "ok_days": 25,
       "sites": 756,
       "url": "http://xmbjm.fh4u.org/dc.txt"
     },
@@ -116,39 +100,31 @@
       "name": "raw.githubusercontent.com/hebijunge/tvbox-config/main/vod.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 13,
-      "sites": 5239,
+      "ok_days": 14,
+      "sites": 4997,
       "url": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/vod.json"
     },
     {
       "name": "raw.githubusercontent.com/hebijunge/tvbox-config/main/tvbox_reco",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 13,
-      "sites": 1625,
+      "ok_days": 14,
+      "sites": 1602,
       "url": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/tvbox_recommended.json"
     },
     {
       "name": "raw.githubusercontent.com/thevip001/tvbox-agg/main/聚合接口/点播合集.jso",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 24,
-      "sites": 1480,
+      "ok_days": 25,
+      "sites": 1469,
       "url": "https://raw.githubusercontent.com/thevip001/tvbox-agg/main/聚合接口/点播合集.json"
-    },
-    {
-      "name": "raw.githubusercontent.com/hebijunge/tvbox-config/main/short.json",
-      "tier": "discovered",
-      "origin": "yingshi_auto",
-      "ok_days": 13,
-      "sites": 306,
-      "url": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/short.json"
     },
     {
       "name": "raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 18,
+      "ok_days": 19,
       "sites": 298,
       "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
     },
@@ -156,7 +132,7 @@
       "name": "jiekou.netlify.app/svip.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 7,
+      "ok_days": 8,
       "sites": 246,
       "url": "https://jiekou.netlify.app/svip.json"
     },
@@ -164,7 +140,7 @@
       "name": "raw.githubusercontent.com/liu673cn/box/main/m.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 12,
+      "ok_days": 13,
       "sites": 234,
       "url": "https://raw.githubusercontent.com/liu673cn/box/main/m.json"
     },
@@ -172,55 +148,55 @@
       "name": "raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/outpu",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 6,
+      "ok_days": 7,
       "sites": 234,
       "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/laoliubei.json"
     },
     {
-      "name": "raw.githubusercontent.com/maoystv/6/main/000.json",
+      "name": "raw.githubusercontent.com/hebijunge/tvbox-config/main/short.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 13,
-      "sites": 172,
-      "url": "https://raw.githubusercontent.com/maoystv/6/main/000.json"
+      "ok_days": 14,
+      "sites": 229,
+      "url": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/short.json"
     },
     {
       "name": "mnyuer.github.io/tvbox-manager/static/clean/jsm.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 7,
+      "ok_days": 8,
       "sites": 161,
       "url": "https://mnyuer.github.io/tvbox-manager/static/clean/jsm.json"
+    },
+    {
+      "name": "raw.githubusercontent.com/maoystv/6/main/000.json",
+      "tier": "discovered",
+      "origin": "yingshi_auto",
+      "ok_days": 14,
+      "sites": 174,
+      "url": "https://raw.githubusercontent.com/maoystv/6/main/000.json"
     },
     {
       "name": "raw.githubusercontent.com/qist/tvbox/master/jsm.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 24,
-      "sites": 161,
+      "ok_days": 25,
+      "sites": 160,
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json"
     },
     {
       "name": "qist.wyfc.qzz.io/jsm.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 24,
-      "sites": 161,
+      "ok_days": 25,
+      "sites": 160,
       "url": "https://qist.wyfc.qzz.io/jsm.json"
-    },
-    {
-      "name": "raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/he",
-      "tier": "discovered",
-      "origin": "yingshi_auto",
-      "ok_days": 13,
-      "sites": 159,
-      "url": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/healthy.json"
     },
     {
       "name": "raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 18,
+      "ok_days": 19,
       "sites": 151,
       "url": "https://raw.githubusercontent.com/yw88075/tvbox/main/yw.json"
     },
@@ -228,55 +204,71 @@
       "name": "raw.githubusercontent.com/thevip001/tvbox-agg/main/聚合接口/点播-JS站.j",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 24,
-      "sites": 143,
+      "ok_days": 25,
+      "sites": 144,
       "url": "https://raw.githubusercontent.com/thevip001/tvbox-agg/main/聚合接口/点播-JS站.json"
     },
     {
       "name": "raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/tvbox.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 7,
+      "ok_days": 8,
       "sites": 140,
       "url": "https://raw.githubusercontent.com/TAO-2026-beep/iptv-hub/main/tvbox.json"
     },
     {
-      "name": "raw.githubusercontent.com/fenghao0/vbox-jk/main/config/tvbox-ok.",
+      "name": "raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/he",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 8,
-      "sites": 128,
-      "url": "https://raw.githubusercontent.com/fenghao0/vbox-jk/main/config/tvbox-ok.json"
+      "ok_days": 14,
+      "sites": 155,
+      "url": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/healthy.json"
     },
     {
       "name": "raw.githubusercontent.com/kimwang1978/tvbox/main/%E5%A4%A9%E5%A4",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 1,
+      "ok_days": 2,
       "sites": 126,
       "url": "https://raw.githubusercontent.com/kimwang1978/tvbox/main/%E5%A4%A9%E5%A4%A9%E5%BC%80%E5%BF%83/api.json"
+    },
+    {
+      "name": "raw.githubusercontent.com/fenghao0/vbox-jk/main/config/tvbox-ok.",
+      "tier": "discovered",
+      "origin": "yingshi_auto",
+      "ok_days": 9,
+      "sites": 128,
+      "url": "https://raw.githubusercontent.com/fenghao0/vbox-jk/main/config/tvbox-ok.json"
     },
     {
       "name": "raw.githubusercontent.com/thevip001/tvbox-agg/main/聚合接口/点播-Py站.j",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 24,
-      "sites": 122,
+      "ok_days": 25,
+      "sites": 120,
       "url": "https://raw.githubusercontent.com/thevip001/tvbox-agg/main/聚合接口/点播-Py站.json"
     },
     {
       "name": "raw.githubusercontent.com/qist/tvbox/master/xiaosa/api.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 24,
-      "sites": 113,
+      "ok_days": 25,
+      "sites": 112,
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/api.json"
+    },
+    {
+      "name": "qist.wyfc.qzz.io/xiaosa/api.json",
+      "tier": "discovered",
+      "origin": "yingshi_auto",
+      "ok_days": 9,
+      "sites": 112,
+      "url": "https://qist.wyfc.qzz.io/xiaosa/api.json"
     },
     {
       "name": "raw.githubusercontent.com/cyccdma-jim/cinema-config/main/box_con",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 1,
+      "ok_days": 2,
       "sites": 109,
       "url": "https://raw.githubusercontent.com/cyccdma-jim/cinema-config/main/box_config.json"
     },
@@ -284,23 +276,23 @@
       "name": "raw.githubusercontent.com/kimwang1978/tvbox/main/PG/api.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 1,
+      "ok_days": 2,
       "sites": 106,
       "url": "https://raw.githubusercontent.com/kimwang1978/tvbox/main/PG/api.json"
     },
     {
-      "name": "qist.wyfc.qzz.io/xiaosa/api.json",
+      "name": "150.158.52.248/tgyg/bbm.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 8,
-      "sites": 113,
-      "url": "https://qist.wyfc.qzz.io/xiaosa/api.json"
+      "ok_days": 19,
+      "sites": 123,
+      "url": "http://150.158.52.248/tgyg/bbm.json"
     },
     {
       "name": "raw.githubusercontent.com/xycvip/tvbox-ysc-config/main/output/mo",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 7,
+      "ok_days": 8,
       "sites": 104,
       "url": "https://raw.githubusercontent.com/xycvip/tvbox-ysc-config/main/output/moyuer.json"
     },
@@ -308,7 +300,7 @@
       "name": "clun.top/box.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 18,
+      "ok_days": 19,
       "sites": 101,
       "url": "https://clun.top/box.json"
     },
@@ -316,7 +308,7 @@
       "name": "raw.githubusercontent.com/kimwang1978/tvbox/main/%E5%A4%A9%E5%BE",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 1,
+      "ok_days": 2,
       "sites": 97,
       "url": "https://raw.githubusercontent.com/kimwang1978/tvbox/main/%E5%A4%A9%E5%BE%AE/api.json"
     },
@@ -324,7 +316,7 @@
       "name": "raw.githubusercontent.com/chitue/dongliTV/main/api.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 13,
+      "ok_days": 14,
       "sites": 93,
       "url": "https://raw.githubusercontent.com/chitue/dongliTV/main/api.json"
     },
@@ -332,31 +324,39 @@
       "name": "raw.githubusercontent.com/cyccdma-jim/cinema-config/main/config.",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 1,
+      "ok_days": 2,
       "sites": 88,
       "url": "https://raw.githubusercontent.com/cyccdma-jim/cinema-config/main/config.json"
     },
     {
-      "name": "raw.githubusercontent.com/xianyuyimu/TVBOX-/main/TVBox/%E4%B8%80",
+      "name": "我不是.摸鱼儿.top",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 1,
-      "sites": 85,
-      "url": "https://raw.githubusercontent.com/xianyuyimu/TVBOX-/main/TVBox/%E4%B8%80%E6%9C%A8cs.json"
+      "ok_days": 19,
+      "sites": 104,
+      "url": "http://我不是.摸鱼儿.top"
     },
     {
       "name": "clun.top/fun.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 24,
+      "ok_days": 25,
       "sites": 87,
       "url": "https://clun.top/fun.json"
+    },
+    {
+      "name": "raw.githubusercontent.com/xianyuyimu/TVBOX-/main/TVBox/%E4%B8%80",
+      "tier": "discovered",
+      "origin": "yingshi_auto",
+      "ok_days": 2,
+      "sites": 85,
+      "url": "https://raw.githubusercontent.com/xianyuyimu/TVBOX-/main/TVBox/%E4%B8%80%E6%9C%A8cs.json"
     },
     {
       "name": "raw.githubusercontent.com/kimwang1978/tvbox/main/%E5%8D%97%E9%A3",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 1,
+      "ok_days": 2,
       "sites": 78,
       "url": "https://raw.githubusercontent.com/kimwang1978/tvbox/main/%E5%8D%97%E9%A3%8E/api.json"
     },
@@ -364,7 +364,7 @@
       "name": "raw.githubusercontent.com/xycvip/tvbox-ysc-config/main/output/ba",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 7,
+      "ok_days": 8,
       "sites": 77,
       "url": "https://raw.githubusercontent.com/xycvip/tvbox-ysc-config/main/output/baohe.json"
     },
@@ -372,7 +372,7 @@
       "name": "raw.githubusercontent.com/kimwang1978/tvbox/main/OK/api.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 1,
+      "ok_days": 2,
       "sites": 76,
       "url": "https://raw.githubusercontent.com/kimwang1978/tvbox/main/OK/api.json"
     },
@@ -380,23 +380,23 @@
       "name": "raw.githack.com/Jamin-f/tvbox-config/main/tvbox.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 17,
-      "sites": 70,
+      "ok_days": 18,
+      "sites": 74,
       "url": "https://raw.githack.com/Jamin-f/tvbox-config/main/tvbox.json"
     },
     {
       "name": "raw.githubusercontent.com/Jamin-f/tvbox-config/main/tvbox.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 18,
-      "sites": 70,
+      "ok_days": 19,
+      "sites": 74,
       "url": "https://raw.githubusercontent.com/Jamin-f/tvbox-config/main/tvbox.json"
     },
     {
       "name": "raw.githubusercontent.com/xianyuyimu/TVBOX-/main/TVBox/%E4%B8%80",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 1,
+      "ok_days": 2,
       "sites": 69,
       "url": "https://raw.githubusercontent.com/xianyuyimu/TVBOX-/main/TVBox/%E4%B8%80%E6%9C%A8%E8%87%AA%E7%94%A8.json"
     },
@@ -404,23 +404,23 @@
       "name": "gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 18,
+      "ok_days": 19,
       "sites": 64,
       "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json"
     },
     {
-      "name": "150.158.52.248/tgyg/bbm.json",
+      "name": "jihulab.com/jyqhkd1/kai/-/raw/main/机缘巧盒凯弟.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 18,
-      "sites": 123,
-      "url": "http://150.158.52.248/tgyg/bbm.json"
+      "ok_days": 25,
+      "sites": 63,
+      "url": "https://jihulab.com/jyqhkd1/kai/-/raw/main/机缘巧盒凯弟.json"
     },
     {
       "name": "raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 24,
+      "ok_days": 25,
       "sites": 62,
       "url": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/接口.json"
     },
@@ -428,39 +428,39 @@
       "name": "raw.githubusercontent.com/fenghao0/tvbox/main/config/tvbox-all.j",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 7,
-      "sites": 62,
+      "ok_days": 8,
+      "sites": 61,
       "url": "https://raw.githubusercontent.com/fenghao0/tvbox/main/config/tvbox-all.json"
     },
     {
       "name": "raw.githubusercontent.com/thevip001/tvbox-agg/main/聚合接口/点播-采集站.j",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 24,
-      "sites": 59,
+      "ok_days": 25,
+      "sites": 60,
       "url": "https://raw.githubusercontent.com/thevip001/tvbox-agg/main/聚合接口/点播-采集站.json"
     },
     {
       "name": "play.iptv365.org/香雅情/api.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 24,
+      "ok_days": 25,
       "sites": 55,
       "url": "https://play.iptv365.org/香雅情/api.json"
     },
     {
-      "name": "jihulab.com/jyqhkd1/kai/-/raw/main/机缘巧盒凯弟.json",
+      "name": "宝盒接口.top",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 24,
-      "sites": 63,
-      "url": "https://jihulab.com/jyqhkd1/kai/-/raw/main/机缘巧盒凯弟.json"
+      "ok_days": 19,
+      "sites": 77,
+      "url": "http://宝盒接口.top"
     },
     {
       "name": "raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/outpu",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 6,
+      "ok_days": 7,
       "sites": 54,
       "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/xiaohezi.json"
     },
@@ -468,7 +468,7 @@
       "name": "raw.githubusercontent.com/mrgaoshuiquan/tvbox-config/main/tvbox.",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 1,
+      "ok_days": 2,
       "sites": 52,
       "url": "https://raw.githubusercontent.com/mrgaoshuiquan/tvbox-config/main/tvbox.json"
     },
@@ -476,7 +476,7 @@
       "name": "raw.githubusercontent.com/qist/tvbox/master/fty.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 24,
+      "ok_days": 25,
       "sites": 50,
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/fty.json"
     },
@@ -484,7 +484,7 @@
       "name": "qist.wyfc.qzz.io/fty.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 8,
+      "ok_days": 9,
       "sites": 50,
       "url": "https://qist.wyfc.qzz.io/fty.json"
     },
@@ -492,7 +492,7 @@
       "name": "raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 24,
+      "ok_days": 25,
       "sites": 49,
       "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json"
     },
@@ -500,7 +500,7 @@
       "name": "raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 13,
+      "ok_days": 14,
       "sites": 48,
       "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json"
     },
@@ -508,39 +508,47 @@
       "name": "dxawi.github.io/0/0.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 18,
+      "ok_days": 19,
       "sites": 48,
       "url": "https://dxawi.github.io/0/0.json"
-    },
-    {
-      "name": "宝盒接口.top",
-      "tier": "discovered",
-      "origin": "yingshi_auto",
-      "ok_days": 18,
-      "sites": 77,
-      "url": "http://宝盒接口.top"
     },
     {
       "name": "ztha.top/TVBox/thdjk.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 24,
+      "ok_days": 25,
       "sites": 48,
       "url": "https://ztha.top/TVBox/thdjk.json"
     },
     {
-      "name": "我不是.摸鱼儿.top",
+      "name": "11405.kstore.space/xiaye/qk4k.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 18,
-      "sites": 104,
-      "url": "http://我不是.摸鱼儿.top"
+      "ok_days": 25,
+      "sites": 43,
+      "url": "https://11405.kstore.space/xiaye/qk4k.json"
+    },
+    {
+      "name": "www.252035.xyz/z/FongMi.json",
+      "tier": "discovered",
+      "origin": "yingshi_auto",
+      "ok_days": 9,
+      "sites": 43,
+      "url": "https://www.252035.xyz/z/FongMi.json"
+    },
+    {
+      "name": "tv.菜妮丝.top",
+      "tier": "discovered",
+      "origin": "yingshi_auto",
+      "ok_days": 9,
+      "sites": 37,
+      "url": "https://tv.菜妮丝.top"
     },
     {
       "name": "raw.githubusercontent.com/xycvip/tvbox-ysc-config/main/output/la",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 7,
+      "ok_days": 8,
       "sites": 37,
       "url": "https://raw.githubusercontent.com/xycvip/tvbox-ysc-config/main/output/lainisi.json"
     },
@@ -548,7 +556,7 @@
       "name": "raw.githubusercontent.com/Greatwallcorner/CatVodSpider/master/js",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 24,
+      "ok_days": 25,
       "sites": 36,
       "url": "https://raw.githubusercontent.com/Greatwallcorner/CatVodSpider/master/json/config.json"
     },
@@ -556,55 +564,47 @@
       "name": "raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 18,
+      "ok_days": 19,
       "sites": 33,
       "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json"
-    },
-    {
-      "name": "tv.菜妮丝.top",
-      "tier": "discovered",
-      "origin": "yingshi_auto",
-      "ok_days": 8,
-      "sites": 37,
-      "url": "https://tv.菜妮丝.top"
     },
     {
       "name": "raw.githubusercontent.com/fenghao0/tvbox/main/config/tvbox-ok.js",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 7,
-      "sites": 32,
+      "ok_days": 8,
+      "sites": 33,
       "url": "https://raw.githubusercontent.com/fenghao0/tvbox/main/config/tvbox-ok.json"
+    },
+    {
+      "name": "android.lushunming.qzz.io/json/index.json",
+      "tier": "discovered",
+      "origin": "yingshi_auto",
+      "ok_days": 14,
+      "sites": 45,
+      "url": "https://android.lushunming.qzz.io/json/index.json"
     },
     {
       "name": "jihulab.com/jyqhkd/kd/-/raw/main/kai.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 24,
+      "ok_days": 25,
       "sites": 28,
       "url": "https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json"
     },
     {
-      "name": "www.252035.xyz/z/FongMi.json",
+      "name": "www.yingm.cc/dm/dm.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 8,
-      "sites": 43,
-      "url": "https://www.252035.xyz/z/FongMi.json"
-    },
-    {
-      "name": "11405.kstore.space/xiaye/qk4k.json",
-      "tier": "discovered",
-      "origin": "yingshi_auto",
-      "ok_days": 24,
-      "sites": 43,
-      "url": "https://11405.kstore.space/xiaye/qk4k.json"
+      "ok_days": 25,
+      "sites": 27,
+      "url": "https://www.yingm.cc/dm/dm.json"
     },
     {
       "name": "raw.githubusercontent.com/zyscdx/tvbox/main/10.txt",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 8,
+      "ok_days": 9,
       "sites": 26,
       "url": "https://raw.githubusercontent.com/zyscdx/tvbox/main/10.txt"
     },
@@ -612,39 +612,23 @@
       "name": "0.wudaozhe.net/5/tv少儿.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 24,
+      "ok_days": 25,
       "sites": 25,
       "url": "https://0.wudaozhe.net/5/tv少儿.json"
-    },
-    {
-      "name": "www.yingm.cc/dm/dm.json",
-      "tier": "discovered",
-      "origin": "yingshi_auto",
-      "ok_days": 24,
-      "sites": 27,
-      "url": "https://www.yingm.cc/dm/dm.json"
     },
     {
       "name": "home.jundie.top:81/top98.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 24,
+      "ok_days": 25,
       "sites": 24,
       "url": "http://home.jundie.top:81/top98.json"
-    },
-    {
-      "name": "android.lushunming.qzz.io/json/index.json",
-      "tier": "discovered",
-      "origin": "yingshi_auto",
-      "ok_days": 13,
-      "sites": 45,
-      "url": "https://android.lushunming.qzz.io/json/index.json"
     },
     {
       "name": "zhangqun1818.serv00.net/zq/api.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 17,
+      "ok_days": 18,
       "sites": 19,
       "url": "https://zhangqun1818.serv00.net/zq/api.json"
     },
@@ -652,31 +636,31 @@
       "name": "raw.githubusercontent.com/niubihu1/tvbox/main/自用仓库.txt",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 12,
-      "sites": 1163,
+      "ok_days": 13,
+      "sites": 1162,
       "url": "https://raw.githubusercontent.com/niubihu1/tvbox/main/自用仓库.txt"
     },
     {
       "name": "raw.githubusercontent.com/larry-biu/tvbox-config/main/warehouse.",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 16,
-      "sites": 337,
+      "ok_days": 17,
+      "sites": 333,
       "url": "https://raw.githubusercontent.com/larry-biu/tvbox-config/main/warehouse.json"
     },
     {
       "name": "larry-biu.github.io/tvbox-config/warehouse-pages.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 16,
-      "sites": 337,
+      "ok_days": 17,
+      "sites": 333,
       "url": "https://larry-biu.github.io/tvbox-config/warehouse-pages.json"
     },
     {
       "name": "xkykmovie.com/api/tvbox/config",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 8,
+      "ok_days": 9,
       "sites": 3,
       "url": "https://xkykmovie.com/api/tvbox/config"
     },
@@ -684,7 +668,7 @@
       "name": "xhztv.top/DC.txt",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 8,
+      "ok_days": 9,
       "sites": 200,
       "url": "http://xhztv.top/DC.txt"
     },
@@ -692,7 +676,7 @@
       "name": "raw.githubusercontent.com/noimank/tvbox/main/tvboxmuti.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 24,
+      "ok_days": 25,
       "sites": 696,
       "url": "https://raw.githubusercontent.com/noimank/tvbox/main/tvboxmuti.json"
     },
@@ -700,7 +684,7 @@
       "name": "gitlab.com/noimank/tvbox/-/raw/main/tvboxmuti.json",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 24,
+      "ok_days": 25,
       "sites": 696,
       "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvboxmuti.json"
     },
@@ -708,7 +692,7 @@
       "name": "raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/outpu",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 6,
+      "ok_days": 7,
       "sites": 267,
       "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/tinghao.json"
     },
@@ -716,20 +700,20 @@
       "name": "raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/outpu",
       "tier": "discovered",
       "origin": "yingshi_auto",
-      "ok_days": 6,
+      "ok_days": 7,
       "sites": 756,
       "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/shiguang.json"
     }
   ],
   "changelog": {
-    "date": "2026-12-09",
-    "added": 1399,
-    "removed": 373,
+    "date": "2026-12-10",
+    "added": 478,
+    "removed": 811,
     "revived": 0,
-    "isolated": 46,
-    "disabled": 20,
-    "total_sites": 4521,
-    "stable_sites": 4334
+    "isolated": 41,
+    "disabled": 21,
+    "total_sites": 4188,
+    "stable_sites": 3993
   },
   "subscribe_links": {
     "stable_pages": "https://liu666666667.github.io/hebingyingshi/output/stable.json",

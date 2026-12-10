@@ -126,6 +126,12 @@
     "last_ok": null
   },
   {
+    "key": "raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/多仓订阅.json",
+    "name": "raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/outpu",
+    "reason": "fail_streak",
+    "last_ok": null
+  },
+  {
     "key": "gitee.com/flybywind2021/tvbox-config/raw/main/config.json",
     "name": "gitee.com/flybywind2021/tvbox-config/raw/main/config.json",
     "reason": "image-spider",
