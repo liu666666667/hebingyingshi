@@ -1,35 +1,5 @@
 [
   {
-    "key": "a009",
-    "name": "老色逼 - NSFW",
-    "type": 1,
-    "api": "https://apilsbzy1.com/api.php/provide/vod",
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "group": "综合-采集站"
-  },
-  {
-    "key": "k1e0faa",
-    "name": "杏吧 - NSFW",
-    "type": 1,
-    "api": "https://xingba222.com/api.php/provide/vod",
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "group": "综合-采集站"
-  },
-  {
-    "key": "a014",
-    "name": "桃花 - NSFW",
-    "type": 1,
-    "api": "https://thzy1.me/api.php/provide/vod",
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "group": "综合-采集站"
-  },
-  {
     "key": "zpyp006",
     "name": "2048成人短剧",
     "type": 3,
@@ -191,40 +161,17 @@
   },
   {
     "key": "51短剧",
-    "name": "🦋 [成人短剧]51短剧.py｜🔞",
+    "name": "🐬51短剧.py 有🔞",
     "type": 3,
-    "api": "https://lytvs.top/py/51duanju.py",
-    "ext": "",
-    "category": "福利",
+    "api": "https://ghfast.top/https://raw.githubusercontent.com/uuy988/fgh998/refs/heads/main/py/51短剧🔞TG @hshsjk9.py",
     "group": "短剧"
   },
   {
     "key": "狂飙短剧",
-    "name": "🦋 [成人短剧]狂飙短剧.py｜🔞",
+    "name": "🐬狂飙短剧.py｜🔞",
     "type": 3,
-    "api": "https://lytvs.top/py/kuangbiaoduanju.py",
-    "ext": "",
-    "category": "福利",
+    "api": "https://ghfast.top/https://raw.githubusercontent.com/uuy988/fgh998/refs/heads/main/py/狂飙短剧🔞.py",
     "group": "短剧"
-  },
-  {
-    "key": "wddj",
-    "name": "🦋 [成人短剧]黄豆短剧.py 有🔞",
-    "type": 3,
-    "api": "https://lytvs.top/py/huangdouduanju.py",
-    "ext": "",
-    "category": "福利",
-    "group": "短剧"
-  },
-  {
-    "key": "精东",
-    "name": "🚀精东",
-    "type": 1,
-    "api": "http://chujia.cc/api.php/provide/vod/from/m3u8/",
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "group": "成人"
   },
   {
     "key": "live",
@@ -373,10 +320,37 @@
     "filterable": 1
   },
   {
+    "key": "c009",
+    "name": "老色逼 - NSFW",
+    "type": 1,
+    "api": "https://apilsbzy1.com/api.php/provide/vod",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1
+  },
+  {
     "key": "c013",
     "name": "黄AVZY - NSFW",
     "type": 1,
     "api": "https://www.pgxdy.com/api/json.php",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1
+  },
+  {
+    "key": "c014",
+    "name": "桃花 - NSFW",
+    "type": 1,
+    "api": "https://thzy1.me/api.php/provide/vod",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1
+  },
+  {
+    "key": "k1e0faa",
+    "name": "杏吧 - NSFW",
+    "type": 1,
+    "api": "https://xingba222.com/api.php/provide/vod",
     "searchable": 1,
     "quickSearch": 1,
     "filterable": 1
