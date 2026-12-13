@@ -1,13 +1,5 @@
 [
   {
-    "key": "live",
-    "name": "💻电视直播",
-    "type": 3,
-    "api": "https://gh.halonice.com/https://github.com/c120487/00/raw/main/api/直播转点播.js",
-    "ext": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/Peter1$https://ghproxy.com/https://raw.githubusercontent.com/c120487/00/main/00live05151.txt#Peter2$https://ghproxy.com/https://raw.githubusercontent.com/c120487/00/main/00live05152.txt#Peter3$https://ghproxy.com/https://raw.githubusercontent.com/c120487/00/main/00live05153.txt#FongMi$https://ghproxy.com/https://raw.githubusercontent.com/FongMi/CatVodSpider/main/txt/adult.txt#Gaotian$https://ghproxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/listx.txt",
-    "group": "其他"
-  },
-  {
     "key": "zpyp006",
     "name": "2048成人短剧",
     "type": 3,
@@ -168,13 +160,6 @@
     "group": "短剧"
   },
   {
-    "key": "狂飙短剧",
-    "name": "🐬狂飙短剧.py｜🔞",
-    "type": 3,
-    "api": "https://ghfast.top/https://raw.githubusercontent.com/uuy988/fgh998/refs/heads/main/py/狂飙短剧🔞.py",
-    "group": "短剧"
-  },
-  {
     "key": "91dj",
     "name": "📀91短剧🪜[🔞]",
     "type": 3,
@@ -189,11 +174,39 @@
     "group": "短剧"
   },
   {
-    "key": "wddj",
-    "name": "📀黄豆🪜[🔞]",
+    "key": "51短剧",
+    "name": "🦋 [成人短剧]51短剧.py｜🔞",
     "type": 3,
-    "api": "https://gh-proxy.org/raw.githubusercontent.com/natasha520/py/refs/heads/main/%E9%BB%84%E8%B1%86%E7%9F%AD%E5%89%A7.py",
+    "api": "https://lytvs.top/py/51duanju.py",
+    "ext": "",
+    "category": "福利",
     "group": "短剧"
+  },
+  {
+    "key": "狂飙短剧",
+    "name": "🦋 [成人短剧]狂飙短剧.py｜🔞",
+    "type": 3,
+    "api": "https://lytvs.top/py/kuangbiaoduanju.py",
+    "ext": "",
+    "category": "福利",
+    "group": "短剧"
+  },
+  {
+    "key": "wddj",
+    "name": "🦋 [成人短剧]黄豆短剧.py 有🔞",
+    "type": 3,
+    "api": "https://lytvs.top/py/huangdouduanju.py",
+    "ext": "",
+    "category": "福利",
+    "group": "短剧"
+  },
+  {
+    "key": "live",
+    "name": "💻电视直播",
+    "type": 3,
+    "api": "https://gh.halonice.com/https://github.com/c120487/00/raw/main/api/直播转点播.js",
+    "ext": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/Peter1$https://ghproxy.com/https://raw.githubusercontent.com/c120487/00/main/00live05151.txt#Peter2$https://ghproxy.com/https://raw.githubusercontent.com/c120487/00/main/00live05152.txt#Peter3$https://ghproxy.com/https://raw.githubusercontent.com/c120487/00/main/00live05153.txt#FongMi$https://ghproxy.com/https://raw.githubusercontent.com/FongMi/CatVodSpider/main/txt/adult.txt#Gaotian$https://ghproxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/listx.txt",
+    "group": "其他"
   },
   {
     "key": "51吸瓜.py",
@@ -220,18 +233,6 @@
     "filterable": 1,
     "playerType": 2,
     "order_num": 0,
-    "ext": "",
-    "group": "其他"
-  },
-  {
-    "key": "Phb.py",
-    "name": "Phb.py",
-    "type": 3,
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/plugin/adult/Phb.py",
-    "order_num": 5,
     "ext": "",
     "group": "其他"
   },
@@ -316,18 +317,6 @@
     "filterable": 1,
     "playerType": 2,
     "order_num": 0,
-    "ext": "",
-    "group": "其他"
-  },
-  {
-    "key": "黑料",
-    "name": "黑料",
-    "type": 3,
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/plugin/adult/heiliao.py",
-    "order_num": 5,
     "ext": "",
     "group": "其他"
   },

@@ -1,10 +1,10 @@
 {
- "date": "2026-12-12 13:32:58",
+ "date": "2026-12-13 12:08:08",
  "channels": {
   "github": {
    "queries": 8,
    "repos": 18,
-   "candidates": 95
+   "candidates": 112
   },
   "ghcode": {
    "queries": 0,
@@ -13,8 +13,8 @@
   },
   "web": {
    "queries": 9,
-   "pages": 37,
-   "candidates": 38
+   "pages": 76,
+   "candidates": 1
   },
   "gitee": {
    "queries": 0,
@@ -30,13 +30,13 @@
    "lists": 0,
    "candidates": 0
   },
-  "candidates_total": 159,
-  "probed": 122,
-  "added_configs": 2,
-  "added_lives": 0,
-  "pruned": 1,
+  "candidates_total": 148,
+  "probed": 126,
+  "added_configs": 0,
+  "added_lives": 1,
+  "pruned": 0,
   "auto_configs": 89,
-  "auto_lives": 17,
-  "elapsed_sec": 113.1
+  "auto_lives": 18,
+  "elapsed_sec": 89.1
  }
 }
