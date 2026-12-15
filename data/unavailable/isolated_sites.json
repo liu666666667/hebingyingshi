@@ -1,5 +1,13 @@
 [
   {
+    "key": "live",
+    "name": "💻电视直播",
+    "type": 3,
+    "api": "https://gh.halonice.com/https://github.com/c120487/00/raw/main/api/直播转点播.js",
+    "ext": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/Peter1$https://ghproxy.com/https://raw.githubusercontent.com/c120487/00/main/00live05151.txt#Peter2$https://ghproxy.com/https://raw.githubusercontent.com/c120487/00/main/00live05152.txt#Peter3$https://ghproxy.com/https://raw.githubusercontent.com/c120487/00/main/00live05153.txt#FongMi$https://ghproxy.com/https://raw.githubusercontent.com/FongMi/CatVodSpider/main/txt/adult.txt#Gaotian$https://ghproxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/listx.txt",
+    "group": "其他"
+  },
+  {
     "key": "zpyp006",
     "name": "2048成人短剧",
     "type": 3,
@@ -187,12 +195,14 @@
     "group": "短剧"
   },
   {
-    "key": "live",
-    "name": "💻电视直播",
-    "type": 3,
-    "api": "https://gh.halonice.com/https://github.com/c120487/00/raw/main/api/直播转点播.js",
-    "ext": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/Peter1$https://ghproxy.com/https://raw.githubusercontent.com/c120487/00/main/00live05151.txt#Peter2$https://ghproxy.com/https://raw.githubusercontent.com/c120487/00/main/00live05152.txt#Peter3$https://ghproxy.com/https://raw.githubusercontent.com/c120487/00/main/00live05153.txt#FongMi$https://ghproxy.com/https://raw.githubusercontent.com/FongMi/CatVodSpider/main/txt/adult.txt#Gaotian$https://ghproxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/listx.txt",
-    "group": "其他"
+    "key": "精东",
+    "name": "🚀精东",
+    "type": 1,
+    "api": "http://chujia.cc/api.php/provide/vod/from/m3u8/",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "group": "成人"
   },
   {
     "key": "5005075157250987989",
