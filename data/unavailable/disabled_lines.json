@@ -66,6 +66,12 @@
     "last_ok": null
   },
   {
+    "key": "ys.cxkjg.cn/api/provide/tvbox",
+    "name": "创享影视",
+    "reason": "fail_streak",
+    "last_ok": "2026-12-09"
+  },
+  {
     "key": "www.xhztv.pro",
     "name": "小盒子",
     "reason": "fail_streak",
@@ -98,7 +104,7 @@
   {
     "key": "肥猫.net",
     "name": "肥猫",
-    "reason": "fail_streak",
+    "reason": "image-spider",
     "last_ok": null
   },
   {
