@@ -160,27 +160,6 @@
     "group": "短剧"
   },
   {
-    "key": "91dj",
-    "name": "📀91短剧🪜[🔞]",
-    "type": 3,
-    "api": "https://gh-proxy.org/raw.githubusercontent.com/natasha520/py/refs/heads/main/91%E7%9F%AD%E5%89%A7.py",
-    "group": "短剧"
-  },
-  {
-    "key": "青桔短剧",
-    "name": "📀青桔🪜[🔞]",
-    "type": 3,
-    "api": "https://gh-proxy.org/raw.githubusercontent.com/natasha520/py/refs/heads/main/%E9%9D%92%E6%A1%94%E7%9F%AD%E5%89%A7.py",
-    "group": "短剧"
-  },
-  {
-    "key": "hgdj",
-    "name": "📀黄果🪜[🔞]",
-    "type": 3,
-    "api": "https://gh-proxy.org/raw.githubusercontent.com/natasha520/py/refs/heads/main/%E9%BB%84%E6%9E%9C%E7%9F%AD%E5%89%A7.py",
-    "group": "短剧"
-  },
-  {
     "key": "51短剧",
     "name": "🦋 [成人短剧]51短剧.py｜🔞",
     "type": 3,
@@ -230,28 +209,20 @@
     "group": "其他"
   },
   {
-    "key": " drpy_有声小说吧",
-    "name": "📢有声┃听书",
+    "key": "drpy_js_91porn",
+    "name": "91porn",
     "type": 3,
-    "api": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/mygoww/xoxo/main/libs/drpy2.min.js",
-    "ext": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/localized/bde200fc23-有声小说吧.js",
-    "group": "其他"
-  },
-  {
-    "key": "drpy_js_pornhub",
-    "name": "Pornhub",
-    "type": 3,
-    "api": "https://raw.githubusercontent.com/Bensonliu666/tvbox-config/main/js/pornhub.js",
+    "api": "https://raw.githubusercontent.com/Bensonliu666/tvbox-config/main/js/91porn.js",
     "searchable": 1,
     "quickSearch": 1,
     "changeable": 1,
     "timeout": 60
   },
   {
-    "key": "drpy_js_91porn",
-    "name": "91porn",
+    "key": "drpy_js_pornhub",
+    "name": "Pornhub",
     "type": 3,
-    "api": "https://raw.githubusercontent.com/Bensonliu666/tvbox-config/main/js/91porn.js",
+    "api": "https://raw.githubusercontent.com/Bensonliu666/tvbox-config/main/js/pornhub.js",
     "searchable": 1,
     "quickSearch": 1,
     "changeable": 1,
@@ -364,6 +335,41 @@
     "searchable": 1,
     "quickSearch": 1,
     "filterable": 1
+  },
+  {
+    "key": "py_porn",
+    "name": "肉视频[py]",
+    "type": 3,
+    "api": "https://clun.top/js/ss/porn.py",
+    "ext": {}
+  },
+  {
+    "key": "py_ysttv",
+    "name": "成人短剧[py]",
+    "type": 3,
+    "api": "https://clun.top/py/ysttv.py",
+    "ext": {}
+  },
+  {
+    "key": "py_91porn",
+    "name": "91porn[py]",
+    "type": 3,
+    "api": "https://clun.top/js/ss/91porn.py",
+    "ext": {}
+  },
+  {
+    "key": "py_javdb",
+    "name": "javdb[py]",
+    "type": 3,
+    "api": "https://clun.top/js/ss/javdb.py",
+    "ext": {}
+  },
+  {
+    "key": "py_18",
+    "name": "🔞 | 快递",
+    "type": 3,
+    "api": "https://clun.top/py/18.py",
+    "ext": {}
   },
   {
     "key": "91",
