@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-22",
-  "added": 579,
-  "removed": 340,
+  "date": "2026-12-23",
+  "added": 545,
+  "removed": 476,
   "revived": 0,
-  "isolated": 49,
+  "isolated": 61,
   "disabled": 23,
-  "total_sites": 4646,
-  "stable_sites": 4626
+  "total_sites": 4715,
+  "stable_sites": 4715
 }

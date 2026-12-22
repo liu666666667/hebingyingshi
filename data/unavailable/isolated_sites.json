@@ -20,16 +20,6 @@
     "group": "短剧"
   },
   {
-    "key": "91短剧",
-    "name": "[成人]91短剧",
-    "type": 3,
-    "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/91%E7%9F%AD%E5%89%A7.py",
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "group": "短剧"
-  },
-  {
     "key": "短剧·涩涩·黄果 (1)",
     "name": "[成人]短剧·涩涩·黄果 (1)",
     "type": 3,
@@ -220,38 +210,140 @@
     "group": "短剧"
   },
   {
-    "key": "51短剧",
-    "name": "🦋 [成人短剧]51短剧.py｜🔞",
-    "type": 3,
-    "api": "https://lytvs.top/py/51duanju.py",
-    "ext": "",
-    "category": "福利",
-    "group": "短剧"
-  },
-  {
-    "key": "狂飙短剧",
-    "name": "🦋 [成人短剧]狂飙短剧.py｜🔞",
-    "type": 3,
-    "api": "https://lytvs.top/py/kuangbiaoduanju.py",
-    "ext": "",
-    "category": "福利",
-    "group": "短剧"
-  },
-  {
-    "key": "wddj",
-    "name": "🦋 [成人短剧]黄豆短剧.py 有🔞",
-    "type": 3,
-    "api": "https://lytvs.top/py/huangdouduanju.py",
-    "ext": "",
-    "category": "福利",
-    "group": "短剧"
-  },
-  {
     "key": "live",
     "name": "💻电视直播",
     "type": 3,
     "api": "https://gh.halonice.com/https://github.com/c120487/00/raw/main/api/直播转点播.js",
     "ext": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/Peter1$https://ghproxy.com/https://raw.githubusercontent.com/c120487/00/main/00live05151.txt#Peter2$https://ghproxy.com/https://raw.githubusercontent.com/c120487/00/main/00live05152.txt#Peter3$https://ghproxy.com/https://raw.githubusercontent.com/c120487/00/main/00live05153.txt#FongMi$https://ghproxy.com/https://raw.githubusercontent.com/FongMi/CatVodSpider/main/txt/adult.txt#Gaotian$https://ghproxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/listx.txt",
+    "group": "其他"
+  },
+  {
+    "key": "aosika",
+    "name": "奥斯卡",
+    "type": 3,
+    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/wanfengde/tvbox/main/adult/aosika_v13.py",
+    "searchable": 0,
+    "quickSearch": 0,
+    "filterable": 0,
+    "changeable": 1,
+    "style": {
+      "type": "rect",
+      "ratio": 1.78
+    },
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36"
+    },
+    "group": "其他"
+  },
+  {
+    "key": "av123",
+    "name": "123AV",
+    "type": 3,
+    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/wanfengde/tvbox/main/adult/av123_v6.py",
+    "searchable": 1,
+    "quickSearch": 0,
+    "filterable": 0,
+    "changeable": 1,
+    "style": {
+      "type": "rect",
+      "ratio": 1.78
+    },
+    "ext": "https://123av.com/",
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36"
+    },
+    "group": "其他"
+  },
+  {
+    "key": "51吸瓜.py",
+    "name": "51吸瓜(py)",
+    "type": 3,
+    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/leiyou-li/PyramidStore/refs/heads/main/plugin/adult/51%E5%90%B8%E7%93%9C.py",
+    "searchable": 1,
+    "changeable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "playerType": 2,
+    "order_num": 0,
+    "ext": "",
+    "group": "其他"
+  },
+  {
+    "key": "baoliao911",
+    "name": "911爆料网",
+    "type": 3,
+    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/wanfengde/tvbox/main/adult/baoliao911_v12.py",
+    "searchable": 1,
+    "quickSearch": 0,
+    "filterable": 0,
+    "changeable": 1,
+    "style": {
+      "type": "rect",
+      "ratio": 1.78
+    },
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36"
+    },
+    "group": "其他"
+  },
+  {
+    "key": "Miss.py",
+    "name": "Miss(py)",
+    "type": 3,
+    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/leiyou-li/PyramidStore/refs/heads/main/plugin/adult/Miss.py",
+    "searchable": 1,
+    "changeable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "playerType": 2,
+    "order_num": 0,
+    "ext": "",
+    "group": "其他"
+  },
+  {
+    "key": "XXOO",
+    "name": "XXOO",
+    "type": 3,
+    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/wanfengde/tvbox/main/adult/xxoo_v13.py",
+    "searchable": 1,
+    "quickSearch": 0,
+    "filterable": 0,
+    "changeable": 1,
+    "style": {
+      "type": "rect",
+      "ratio": 1.78
+    },
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36"
+    },
+    "group": "其他"
+  },
+  {
+    "key": "Xhm.py",
+    "name": "Xhm(py)",
+    "type": 3,
+    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/leiyou-li/PyramidStore/refs/heads/main/plugin/adult/Xhm.py",
+    "searchable": 1,
+    "changeable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "playerType": 2,
+    "order_num": 0,
+    "ext": "",
+    "group": "其他"
+  },
+  {
+    "key": "Xvd.py",
+    "name": "Xvd(py)",
+    "type": 3,
+    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/leiyou-li/PyramidStore/refs/heads/main/plugin/adult/Xvd.py",
+    "searchable": 1,
+    "changeable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "playerType": 2,
+    "order_num": 0,
+    "ext": "",
     "group": "其他"
   },
   {
@@ -272,7 +364,7 @@
     "key": "5140283850236067573",
     "name": "aliluya1977 [快]",
     "type": 3,
-    "api": "https://v6.gh-proxy.org/https://raw.githubusercontent.com/aliluya1977/TVBox/35b1b50ee77ee4e422fc2b9cb83ac0668016305e/xm.json",
+    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/aliluya1977/TVBox/35b1b50ee77ee4e422fc2b9cb83ac0668016305e/xm.json",
     "searchable": 1,
     "quickSearch": 1,
     "filterable": 1,
@@ -283,23 +375,157 @@
     "group": "其他"
   },
   {
-    "key": " drpy_有声小说吧",
-    "name": "📢有声┃听书",
+    "key": "yiqicao",
+    "name": "一起草🍥",
     "type": 3,
-    "api": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/mygoww/xoxo/main/libs/drpy2.min.js",
-    "ext": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/localized/bde200fc23-有声小说吧.js",
+    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/wanfengde/tvbox/main/adult/yiqicao_v12.py",
+    "searchable": 1,
+    "quickSearch": 0,
+    "filterable": 0,
+    "changeable": 1,
+    "style": {
+      "type": "rect",
+      "ratio": 1.78
+    },
+    "ext": "https://17c.tw",
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36"
+    },
     "group": "其他"
   },
   {
-    "key": "drpy_js_91porn",
-    "name": "91porn",
+    "key": "jiujiusese",
+    "name": "久久瑟瑟",
     "type": 3,
-    "api": "https://raw.githubusercontent.com/Bensonliu666/tvbox-config/main/lib/drpy2_single.js",
-    "ext": "https://raw.githubusercontent.com/Bensonliu666/tvbox-config/main/js/drpy2/91porn.js",
+    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/wanfengde/tvbox/main/adult/jiujiusese_v11.py",
     "searchable": 1,
-    "quickSearch": 1,
+    "quickSearch": 0,
+    "filterable": 0,
     "changeable": 1,
-    "timeout": 60
+    "ext": "https://iegeewiet-4mag.hscwang26y2m.xyz",
+    "style": {
+      "type": "rect",
+      "ratio": 1.78
+    },
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36"
+    },
+    "group": "其他"
+  },
+  {
+    "key": "xingba",
+    "name": "杏吧",
+    "type": 3,
+    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/wanfengde/tvbox/main/adult/xingba_v7.py",
+    "searchable": 1,
+    "quickSearch": 0,
+    "filterable": 0,
+    "changeable": 1,
+    "style": {
+      "type": "rect",
+      "ratio": 1.78
+    },
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36"
+    },
+    "group": "其他"
+  },
+  {
+    "key": "meiridasai",
+    "name": "每日大赛",
+    "type": 3,
+    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/wanfengde/tvbox/main/adult/meiridasai_v12.py",
+    "ext": "https://appear.mvoluxyv.cc",
+    "searchable": 1,
+    "quickSearch": 0,
+    "filterable": 0,
+    "changeable": 1,
+    "style": {
+      "type": "rect",
+      "ratio": 1.78
+    },
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36"
+    },
+    "group": "其他"
+  },
+  {
+    "key": "浴火社APP.py",
+    "name": "浴火社APP(py)",
+    "type": 3,
+    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/leiyou-li/PyramidStore/refs/heads/main/plugin/adult/%E6%B5%B4%E7%81%AB%E7%A4%BEAPP.py",
+    "searchable": 1,
+    "changeable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "playerType": 2,
+    "order_num": 0,
+    "ext": "",
+    "group": "其他"
+  },
+  {
+    "key": "花都.py",
+    "name": "花都(py)",
+    "type": 3,
+    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/leiyou-li/PyramidStore/refs/heads/main/plugin/adult/%E8%8A%B1%E9%83%BD.py",
+    "searchable": 1,
+    "changeable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "playerType": 2,
+    "order_num": 0,
+    "ext": "",
+    "group": "其他"
+  },
+  {
+    "key": "香蕉APP.py",
+    "name": "香蕉APP(py)",
+    "type": 3,
+    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/leiyou-li/PyramidStore/refs/heads/main/plugin/adult/%E9%A6%99%E8%95%89APP.py",
+    "searchable": 1,
+    "changeable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "playerType": 2,
+    "order_num": 0,
+    "ext": "",
+    "group": "其他"
+  },
+  {
+    "key": "heiliaobdy",
+    "name": "黑料不打烊",
+    "type": 3,
+    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/wanfengde/tvbox/main/adult/heiliaobdy_v12.py",
+    "searchable": 1,
+    "quickSearch": 0,
+    "filterable": 0,
+    "changeable": 1,
+    "style": {
+      "type": "rect",
+      "ratio": 1.78
+    },
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36"
+    },
+    "group": "其他"
+  },
+  {
+    "key": "黑料网",
+    "name": "黑料网",
+    "type": 3,
+    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/wanfengde/tvbox/main/adult/heiliaowang_v13.py",
+    "searchable": 1,
+    "quickSearch": 0,
+    "filterable": 0,
+    "changeable": 1,
+    "style": {
+      "type": "rect",
+      "ratio": 1.78
+    },
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36"
+    },
+    "group": "其他"
   },
   {
     "key": "drpy_js_pornhub",
@@ -307,6 +533,17 @@
     "type": 3,
     "api": "https://raw.githubusercontent.com/Bensonliu666/tvbox-config/main/lib/drpy2_single.js",
     "ext": "https://raw.githubusercontent.com/Bensonliu666/tvbox-config/main/js/drpy2/pornhub.js",
+    "searchable": 1,
+    "quickSearch": 1,
+    "changeable": 1,
+    "timeout": 60
+  },
+  {
+    "key": "drpy_js_91porn",
+    "name": "91porn",
+    "type": 3,
+    "api": "https://raw.githubusercontent.com/Bensonliu666/tvbox-config/main/lib/drpy2_single.js",
+    "ext": "https://raw.githubusercontent.com/Bensonliu666/tvbox-config/main/js/drpy2/91porn.js",
     "searchable": 1,
     "quickSearch": 1,
     "changeable": 1,
