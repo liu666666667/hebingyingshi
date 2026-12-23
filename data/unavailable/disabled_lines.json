@@ -148,5 +148,11 @@
     "name": "raw.githubusercontent.com/TVboxorg/TVbox/main/dist/tvbox.json",
     "reason": "image-spider",
     "last_ok": null
+  },
+  {
+    "key": "raw.githubusercontent.com/txtvv/txtv/main/tvbox/cang.json",
+    "name": "raw.githubusercontent.com/txtvv/txtv/main/tvbox/cang.json",
+    "reason": "fail_streak",
+    "last_ok": null
   }
 ]
