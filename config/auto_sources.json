@@ -9,9 +9,9 @@
    ],
    "channel": "github",
    "first_seen": "2026-11-26 09:20:52",
-   "last_ok": "2026-12-24 02:51:19",
+   "last_ok": "2026-12-25 02:30:57",
    "fail_streak": 0,
-   "score": 4718
+   "score": 5085
   },
   {
    "id": "auto_rawgithubuserc_7e0cef",
@@ -22,9 +22,9 @@
    ],
    "channel": "github",
    "first_seen": "2026-11-25 20:09:53",
-   "last_ok": "2026-12-24 02:51:19",
+   "last_ok": "2026-12-25 02:30:57",
    "fail_streak": 0,
-   "score": 1561
+   "score": 1725
   },
   {
    "id": "auto_rawgithubuserc_3b3417",
@@ -35,22 +35,9 @@
    ],
    "channel": "github",
    "first_seen": "2026-11-26 09:20:52",
-   "last_ok": "2026-12-24 02:51:19",
+   "last_ok": "2026-12-25 02:30:57",
    "fail_streak": 0,
-   "score": 1469
-  },
-  {
-   "id": "auto_rawgithubuserc_694e46",
-   "name": "raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
-   "type": "single",
-   "urls": [
-    "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
-   ],
-   "channel": "seeds",
-   "first_seen": "2026-11-26 07:26:52",
-   "last_ok": "2026-12-24 02:51:19",
-   "fail_streak": 0,
-   "score": 298
+   "score": 1487
   },
   {
    "id": "auto_rawgithubuserc_979583",
@@ -61,9 +48,22 @@
    ],
    "channel": "github",
    "first_seen": "2026-11-26 09:20:52",
-   "last_ok": "2026-12-24 02:51:19",
+   "last_ok": "2026-12-25 02:30:57",
    "fail_streak": 0,
-   "score": 256
+   "score": 304
+  },
+  {
+   "id": "auto_rawgithubuserc_694e46",
+   "name": "raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+   "type": "single",
+   "urls": [
+    "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
+   ],
+   "channel": "seeds",
+   "first_seen": "2026-11-26 07:26:52",
+   "last_ok": "2026-12-25 02:30:57",
+   "fail_streak": 0,
+   "score": 298
   },
   {
    "id": "auto_jiekounetlifya_c3b96f",
@@ -74,7 +74,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-02 18:29:07",
-   "last_ok": "2026-12-24 02:51:19",
+   "last_ok": "2026-12-25 02:30:57",
    "fail_streak": 0,
    "score": 246
   },
@@ -87,7 +87,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-24 02:52:51",
-   "last_ok": "2026-12-24 02:52:51",
+   "last_ok": "2026-12-25 02:30:57",
    "fail_streak": 0,
    "score": 246
   },
@@ -100,7 +100,7 @@
    ],
    "channel": "web",
    "first_seen": "2026-11-27 05:11:49",
-   "last_ok": "2026-12-24 02:51:19",
+   "last_ok": "2026-12-25 02:30:57",
    "fail_streak": 0,
    "score": 234
   },
@@ -113,7 +113,7 @@
    ],
    "channel": "web",
    "first_seen": "2026-12-03 22:48:48",
-   "last_ok": "2026-12-24 02:51:19",
+   "last_ok": "2026-12-25 02:30:57",
    "fail_streak": 0,
    "score": 234
   },
@@ -126,7 +126,7 @@
    ],
    "channel": "web",
    "first_seen": "2026-12-06 04:08:15",
-   "last_ok": "2026-12-24 02:51:19",
+   "last_ok": "2026-12-25 02:30:57",
    "fail_streak": 0,
    "score": 234
   },
@@ -139,7 +139,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-24 02:52:51",
-   "last_ok": "2026-12-24 02:52:51",
+   "last_ok": "2026-12-25 02:30:57",
    "fail_streak": 0,
    "score": 234
   },
@@ -152,7 +152,7 @@
    ],
    "channel": "web",
    "first_seen": "2026-12-19 01:33:56",
-   "last_ok": "2026-12-24 02:51:19",
+   "last_ok": "2026-12-25 02:30:57",
    "fail_streak": 0,
    "score": 192
   },
@@ -165,22 +165,9 @@
    ],
    "channel": "github",
    "first_seen": "2026-11-26 09:20:52",
-   "last_ok": "2026-12-24 02:51:19",
+   "last_ok": "2026-12-25 02:30:59",
    "fail_streak": 0,
-   "score": 181
-  },
-  {
-   "id": "auto_rawgithubuserc_368a9e",
-   "name": "raw.githubusercontent.com/thevip001/tvbox-agg/main/聚合接口/点播-JS站.j",
-   "type": "single",
-   "urls": [
-    "https://raw.githubusercontent.com/thevip001/tvbox-agg/main/聚合接口/点播-JS站.json"
-   ],
-   "channel": "github",
-   "first_seen": "2026-11-25 20:09:53",
-   "last_ok": "2026-12-24 02:51:20",
-   "fail_streak": 0,
-   "score": 172
+   "score": 182
   },
   {
    "id": "auto_rawgithubuserc_f1d66b",
@@ -191,7 +178,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-24 02:52:51",
-   "last_ok": "2026-12-24 02:52:51",
+   "last_ok": "2026-12-25 02:30:59",
    "fail_streak": 0,
    "score": 168
   },
@@ -204,9 +191,22 @@
    ],
    "channel": "web",
    "first_seen": "2026-12-19 01:33:56",
-   "last_ok": "2026-12-24 02:51:19",
+   "last_ok": "2026-12-25 02:30:59",
    "fail_streak": 0,
    "score": 165
+  },
+  {
+   "id": "auto_rawgithubuserc_368a9e",
+   "name": "raw.githubusercontent.com/thevip001/tvbox-agg/main/聚合接口/点播-JS站.j",
+   "type": "single",
+   "urls": [
+    "https://raw.githubusercontent.com/thevip001/tvbox-agg/main/聚合接口/点播-JS站.json"
+   ],
+   "channel": "github",
+   "first_seen": "2026-11-25 20:09:53",
+   "last_ok": "2026-12-25 02:30:59",
+   "fail_streak": 0,
+   "score": 163
   },
   {
    "id": "auto_mnyuergithubio_7ea7af",
@@ -217,9 +217,9 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-02 18:29:07",
-   "last_ok": "2026-12-24 02:51:20",
+   "last_ok": "2026-12-25 02:30:59",
    "fail_streak": 0,
-   "score": 152
+   "score": 154
   },
   {
    "id": "auto_rawgithubuserc_af93f3",
@@ -230,9 +230,9 @@
    ],
    "channel": "github",
    "first_seen": "2026-11-25 20:09:53",
-   "last_ok": "2026-12-24 02:51:20",
+   "last_ok": "2026-12-25 02:30:59",
    "fail_streak": 0,
-   "score": 152
+   "score": 154
   },
   {
    "id": "auto_qistwyfcqzzio_a03e43",
@@ -243,9 +243,9 @@
    ],
    "channel": "web",
    "first_seen": "2026-11-25 21:40:31",
-   "last_ok": "2026-12-24 02:51:20",
+   "last_ok": "2026-12-25 02:30:59",
    "fail_streak": 0,
-   "score": 152
+   "score": 154
   },
   {
    "id": "auto_rawgithubuserc_61b4d1",
@@ -256,7 +256,20 @@
    ],
    "channel": "seeds",
    "first_seen": "2026-11-26 07:26:52",
-   "last_ok": "2026-12-24 02:51:20",
+   "last_ok": "2026-12-25 02:30:59",
+   "fail_streak": 0,
+   "score": 151
+  },
+  {
+   "id": "auto_rawgithubuserc_12a5b3",
+   "name": "raw.githubusercontent.com/thevip001/tvbox-agg/main/聚合接口/点播-Py站.j",
+   "type": "single",
+   "urls": [
+    "https://raw.githubusercontent.com/thevip001/tvbox-agg/main/聚合接口/点播-Py站.json"
+   ],
+   "channel": "github",
+   "first_seen": "2026-11-25 20:09:53",
+   "last_ok": "2026-12-25 02:31:01",
    "fail_streak": 0,
    "score": 151
   },
@@ -269,22 +282,9 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-12 13:32:58",
-   "last_ok": "2026-12-24 02:51:20",
+   "last_ok": "2026-12-25 02:30:59",
    "fail_streak": 0,
    "score": 149
-  },
-  {
-   "id": "auto_cnbcool_299c02",
-   "name": "cnb.cool/luotao-dev/tvbo/-/git/raw/main/svip.json",
-   "type": "single",
-   "urls": [
-    "https://cnb.cool/luotao-dev/tvbo/-/git/raw/main/svip.json"
-   ],
-   "channel": "github",
-   "first_seen": "2026-12-21 01:03:37",
-   "last_ok": "2026-12-24 02:51:20",
-   "fail_streak": 0,
-   "score": 135
   },
   {
    "id": "auto_rawgithubuserc_0dc0af",
@@ -295,9 +295,22 @@
    ],
    "channel": "github",
    "first_seen": "2026-11-26 09:20:52",
-   "last_ok": "2026-12-24 02:51:20",
+   "last_ok": "2026-12-25 02:30:59",
    "fail_streak": 0,
-   "score": 130
+   "score": 147
+  },
+  {
+   "id": "auto_cnbcool_299c02",
+   "name": "cnb.cool/luotao-dev/tvbo/-/git/raw/main/svip.json",
+   "type": "single",
+   "urls": [
+    "https://cnb.cool/luotao-dev/tvbo/-/git/raw/main/svip.json"
+   ],
+   "channel": "github",
+   "first_seen": "2026-12-21 01:03:37",
+   "last_ok": "2026-12-25 02:30:59",
+   "fail_streak": 0,
+   "score": 135
   },
   {
    "id": "auto_rawgithubuserc_c3a3da",
@@ -308,7 +321,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-01 09:32:43",
-   "last_ok": "2026-12-24 02:51:20",
+   "last_ok": "2026-12-25 02:30:59",
    "fail_streak": 0,
    "score": 128
   },
@@ -321,7 +334,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-09 07:21:48",
-   "last_ok": "2026-12-24 02:51:20",
+   "last_ok": "2026-12-25 02:31:01",
    "fail_streak": 0,
    "score": 126
   },
@@ -334,7 +347,7 @@
    ],
    "channel": "seeds",
    "first_seen": "2026-11-26 07:26:52",
-   "last_ok": "2026-12-24 02:51:22",
+   "last_ok": "2026-12-25 02:31:01",
    "fail_streak": 0,
    "score": 123
   },
@@ -347,22 +360,9 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-11 13:36:58",
-   "last_ok": "2026-12-24 02:51:22",
+   "last_ok": "2026-12-25 02:31:01",
    "fail_streak": 0,
    "score": 122
-  },
-  {
-   "id": "auto_rawgithubuserc_12a5b3",
-   "name": "raw.githubusercontent.com/thevip001/tvbox-agg/main/聚合接口/点播-Py站.j",
-   "type": "single",
-   "urls": [
-    "https://raw.githubusercontent.com/thevip001/tvbox-agg/main/聚合接口/点播-Py站.json"
-   ],
-   "channel": "github",
-   "first_seen": "2026-11-25 20:09:53",
-   "last_ok": "2026-12-24 02:51:20",
-   "fail_streak": 0,
-   "score": 121
   },
   {
    "id": "auto_rawgithubuserc_b73275",
@@ -373,7 +373,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-02 18:29:07",
-   "last_ok": "2026-12-24 02:51:22",
+   "last_ok": "2026-12-25 02:31:01",
    "fail_streak": 0,
    "score": 120,
    "expand": true
@@ -387,9 +387,9 @@
    ],
    "channel": "web",
    "first_seen": "2026-11-25 21:40:31",
-   "last_ok": "2026-12-24 02:51:22",
+   "last_ok": "2026-12-25 02:31:01",
    "fail_streak": 0,
-   "score": 110
+   "score": 112
   },
   {
    "id": "auto_qistwyfcqzzio_1fda6f",
@@ -400,9 +400,9 @@
    ],
    "channel": "web",
    "first_seen": "2026-12-01 09:32:43",
-   "last_ok": "2026-12-24 02:51:22",
+   "last_ok": "2026-12-25 02:31:01",
    "fail_streak": 0,
-   "score": 110
+   "score": 112
   },
   {
    "id": "auto_qistugigcdpdns_ca2e33",
@@ -413,9 +413,9 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-21 01:03:37",
-   "last_ok": "2026-12-24 02:51:22",
+   "last_ok": "2026-12-25 02:31:01",
    "fail_streak": 0,
-   "score": 110
+   "score": 112
   },
   {
    "id": "auto_cluntop_9a03a6",
@@ -426,7 +426,7 @@
    ],
    "channel": "seeds",
    "first_seen": "2026-11-26 07:26:52",
-   "last_ok": "2026-12-24 02:51:22",
+   "last_ok": "2026-12-25 02:31:01",
    "fail_streak": 0,
    "score": 110
   },
@@ -439,7 +439,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-09 07:21:48",
-   "last_ok": "2026-12-24 02:51:22",
+   "last_ok": "2026-12-25 02:31:01",
    "fail_streak": 0,
    "score": 109
   },
@@ -452,7 +452,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-09 07:21:48",
-   "last_ok": "2026-12-24 02:51:22",
+   "last_ok": "2026-12-25 02:31:01",
    "fail_streak": 0,
    "score": 106
   },
@@ -465,7 +465,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-11-26 07:26:52",
-   "last_ok": "2026-12-24 02:51:22",
+   "last_ok": "2026-12-25 02:31:01",
    "fail_streak": 0,
    "score": 101
   },
@@ -478,7 +478,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-02 18:29:07",
-   "last_ok": "2026-12-24 02:51:22",
+   "last_ok": "2026-12-25 02:31:03",
    "fail_streak": 0,
    "score": 101
   },
@@ -491,7 +491,7 @@
    ],
    "channel": "web",
    "first_seen": "2026-11-27 05:11:49",
-   "last_ok": "2026-12-24 02:51:22",
+   "last_ok": "2026-12-25 02:31:03",
    "fail_streak": 0,
    "score": 101
   },
@@ -504,7 +504,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-09 07:21:48",
-   "last_ok": "2026-12-24 02:51:24",
+   "last_ok": "2026-12-25 02:31:03",
    "fail_streak": 0,
    "score": 97
   },
@@ -517,7 +517,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-11-26 09:20:52",
-   "last_ok": "2026-12-24 02:51:24",
+   "last_ok": "2026-12-25 02:31:03",
    "fail_streak": 0,
    "score": 93
   },
@@ -530,7 +530,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-09 07:21:48",
-   "last_ok": "2026-12-24 02:51:24",
+   "last_ok": "2026-12-25 02:31:03",
    "fail_streak": 0,
    "score": 88
   },
@@ -543,9 +543,22 @@
    ],
    "channel": "github",
    "first_seen": "2026-11-25 20:53:20",
-   "last_ok": "2026-12-24 02:51:24",
+   "last_ok": "2026-12-25 02:31:03",
    "fail_streak": 0,
    "score": 87
+  },
+  {
+   "id": "auto_rawgithubuserc_485816",
+   "name": "raw.githubusercontent.com/thevip001/tvbox-agg/main/聚合接口/点播-采集站.j",
+   "type": "single",
+   "urls": [
+    "https://raw.githubusercontent.com/thevip001/tvbox-agg/main/聚合接口/点播-采集站.json"
+   ],
+   "channel": "github",
+   "first_seen": "2026-11-25 20:53:20",
+   "last_ok": "2026-12-25 02:31:09",
+   "fail_streak": 0,
+   "score": 86
   },
   {
    "id": "auto_rawgithubuserc_2ca59e",
@@ -556,7 +569,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-09 07:21:48",
-   "last_ok": "2026-12-24 02:51:24",
+   "last_ok": "2026-12-25 02:31:03",
    "fail_streak": 0,
    "score": 85
   },
@@ -569,7 +582,7 @@
    ],
    "channel": "web",
    "first_seen": "2026-12-19 01:33:56",
-   "last_ok": "2026-12-24 02:51:24",
+   "last_ok": "2026-12-25 02:31:03",
    "fail_streak": 0,
    "score": 84
   },
@@ -582,7 +595,20 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-02 18:29:07",
-   "last_ok": "2026-12-24 02:51:20",
+   "last_ok": "2026-12-25 02:31:03",
+   "fail_streak": 0,
+   "score": 80
+  },
+  {
+   "id": "auto_rawgithubuserc_e04efc",
+   "name": "raw.githubusercontent.com/looomix/TVbox-Configs/main/api/tvbox.j",
+   "type": "single",
+   "urls": [
+    "https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/tvbox.json"
+   ],
+   "channel": "github",
+   "first_seen": "2026-12-16 13:45:30",
+   "last_ok": "2026-12-25 02:31:11",
    "fail_streak": 0,
    "score": 80
   },
@@ -595,7 +621,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-24 02:52:51",
-   "last_ok": "2026-12-24 02:52:51",
+   "last_ok": "2026-12-25 02:31:03",
    "fail_streak": 0,
    "score": 79
   },
@@ -608,7 +634,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-09 07:21:48",
-   "last_ok": "2026-12-24 02:51:24",
+   "last_ok": "2026-12-25 02:31:03",
    "fail_streak": 0,
    "score": 78
   },
@@ -621,7 +647,20 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-09 07:21:48",
-   "last_ok": "2026-12-24 02:51:24",
+   "last_ok": "2026-12-25 02:31:03",
+   "fail_streak": 0,
+   "score": 76
+  },
+  {
+   "id": "auto_rawgithubuserc_21271b",
+   "name": "raw.githubusercontent.com/fenghao0/tvbox/main/config/tvbox-all.j",
+   "type": "single",
+   "urls": [
+    "https://raw.githubusercontent.com/fenghao0/tvbox/main/config/tvbox-all.json"
+   ],
+   "channel": "github",
+   "first_seen": "2026-12-02 18:29:07",
+   "last_ok": "2026-12-25 02:31:05",
    "fail_streak": 0,
    "score": 76
   },
@@ -634,35 +673,9 @@
    ],
    "channel": "web",
    "first_seen": "2026-12-18 01:50:30",
-   "last_ok": "2026-12-24 02:51:24",
+   "last_ok": "2026-12-25 02:31:05",
    "fail_streak": 0,
    "score": 75
-  },
-  {
-   "id": "auto_rawgithackcom_076e98",
-   "name": "raw.githack.com/Jamin-f/tvbox-config/main/tvbox.json",
-   "type": "single",
-   "urls": [
-    "https://raw.githack.com/Jamin-f/tvbox-config/main/tvbox.json"
-   ],
-   "channel": "github",
-   "first_seen": "2026-11-26 07:39:54",
-   "last_ok": "2026-12-24 02:51:26",
-   "fail_streak": 0,
-   "score": 71
-  },
-  {
-   "id": "auto_rawgithubuserc_2eaf23",
-   "name": "raw.githubusercontent.com/Jamin-f/tvbox-config/main/tvbox.json",
-   "type": "single",
-   "urls": [
-    "https://raw.githubusercontent.com/Jamin-f/tvbox-config/main/tvbox.json"
-   ],
-   "channel": "github",
-   "first_seen": "2026-11-26 07:26:52",
-   "last_ok": "2026-12-24 02:51:26",
-   "fail_streak": 0,
-   "score": 71
   },
   {
    "id": "auto_top_941960",
@@ -673,7 +686,7 @@
    ],
    "channel": "seeds",
    "first_seen": "2026-11-26 07:26:52",
-   "last_ok": "2026-12-24 02:51:24",
+   "last_ok": "2026-12-25 02:31:05",
    "fail_streak": 0,
    "score": 70
   },
@@ -686,20 +699,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-02 18:29:07",
-   "last_ok": "2026-12-24 02:51:24",
-   "fail_streak": 0,
-   "score": 70
-  },
-  {
-   "id": "auto_rawgithubuserc_21271b",
-   "name": "raw.githubusercontent.com/fenghao0/tvbox/main/config/tvbox-all.j",
-   "type": "single",
-   "urls": [
-    "https://raw.githubusercontent.com/fenghao0/tvbox/main/config/tvbox-all.json"
-   ],
-   "channel": "github",
-   "first_seen": "2026-12-02 18:29:07",
-   "last_ok": "2026-12-24 02:51:26",
+   "last_ok": "2026-12-25 02:31:05",
    "fail_streak": 0,
    "score": 70
   },
@@ -712,7 +712,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-09 07:21:48",
-   "last_ok": "2026-12-24 02:51:26",
+   "last_ok": "2026-12-25 02:31:05",
    "fail_streak": 0,
    "score": 69
   },
@@ -725,9 +725,48 @@
    ],
    "channel": "seeds",
    "first_seen": "2026-11-26 07:26:52",
-   "last_ok": "2026-12-24 02:51:26",
+   "last_ok": "2026-12-25 02:31:05",
    "fail_streak": 0,
    "score": 64
+  },
+  {
+   "id": "auto_jihulabcom_4dccb4",
+   "name": "jihulab.com/jyqhkd1/kai/-/raw/main/机缘巧盒凯弟.json",
+   "type": "single",
+   "urls": [
+    "https://jihulab.com/jyqhkd1/kai/-/raw/main/机缘巧盒凯弟.json"
+   ],
+   "channel": "seeds",
+   "first_seen": "2026-11-25 20:53:20",
+   "last_ok": "2026-12-25 02:31:18",
+   "fail_streak": 0,
+   "score": 63
+  },
+  {
+   "id": "auto_rawgithackcom_076e98",
+   "name": "raw.githack.com/Jamin-f/tvbox-config/main/tvbox.json",
+   "type": "single",
+   "urls": [
+    "https://raw.githack.com/Jamin-f/tvbox-config/main/tvbox.json"
+   ],
+   "channel": "github",
+   "first_seen": "2026-11-26 07:39:54",
+   "last_ok": "2026-12-25 02:31:05",
+   "fail_streak": 0,
+   "score": 62
+  },
+  {
+   "id": "auto_rawgithubuserc_2eaf23",
+   "name": "raw.githubusercontent.com/Jamin-f/tvbox-config/main/tvbox.json",
+   "type": "single",
+   "urls": [
+    "https://raw.githubusercontent.com/Jamin-f/tvbox-config/main/tvbox.json"
+   ],
+   "channel": "github",
+   "first_seen": "2026-11-26 07:26:52",
+   "last_ok": "2026-12-25 02:31:05",
+   "fail_streak": 0,
+   "score": 62
   },
   {
    "id": "auto_playiptv365org_8dbcb2",
@@ -738,7 +777,7 @@
    ],
    "channel": "seeds",
    "first_seen": "2026-11-25 20:53:20",
-   "last_ok": "2026-12-24 02:51:26",
+   "last_ok": "2026-12-25 02:31:05",
    "fail_streak": 0,
    "score": 55
   },
@@ -751,7 +790,7 @@
    ],
    "channel": "web",
    "first_seen": "2026-12-19 01:33:56",
-   "last_ok": "2026-12-24 02:51:26",
+   "last_ok": "2026-12-25 02:31:05",
    "fail_streak": 0,
    "score": 55
   },
@@ -764,7 +803,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-11-26 09:20:52",
-   "last_ok": "2026-12-24 02:51:26",
+   "last_ok": "2026-12-25 02:31:05",
    "fail_streak": 0,
    "score": 54,
    "expand": true
@@ -778,7 +817,7 @@
    ],
    "channel": "web",
    "first_seen": "2026-12-03 22:48:48",
-   "last_ok": "2026-12-24 02:51:26",
+   "last_ok": "2026-12-25 02:31:05",
    "fail_streak": 0,
    "score": 54,
    "expand": true
@@ -792,22 +831,9 @@
    ],
    "channel": "web",
    "first_seen": "2026-12-03 22:48:48",
-   "last_ok": "2026-12-24 02:51:26",
+   "last_ok": "2026-12-25 02:31:09",
    "fail_streak": 0,
    "score": 54
-  },
-  {
-   "id": "auto_rawgithubuserc_485816",
-   "name": "raw.githubusercontent.com/thevip001/tvbox-agg/main/聚合接口/点播-采集站.j",
-   "type": "single",
-   "urls": [
-    "https://raw.githubusercontent.com/thevip001/tvbox-agg/main/聚合接口/点播-采集站.json"
-   ],
-   "channel": "github",
-   "first_seen": "2026-11-25 20:53:20",
-   "last_ok": "2026-12-24 02:51:24",
-   "fail_streak": 0,
-   "score": 53
   },
   {
    "id": "auto_rawgithubuserc_60a5b1",
@@ -818,7 +844,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-09 07:21:48",
-   "last_ok": "2026-12-24 02:51:26",
+   "last_ok": "2026-12-25 02:31:09",
    "fail_streak": 0,
    "score": 52
   },
@@ -831,7 +857,7 @@
    ],
    "channel": "web",
    "first_seen": "2026-11-25 21:40:31",
-   "last_ok": "2026-12-24 02:51:28",
+   "last_ok": "2026-12-25 02:31:09",
    "fail_streak": 0,
    "score": 49
   },
@@ -844,7 +870,7 @@
    ],
    "channel": "web",
    "first_seen": "2026-12-01 09:32:43",
-   "last_ok": "2026-12-24 02:51:28",
+   "last_ok": "2026-12-25 02:31:09",
    "fail_streak": 0,
    "score": 49
   },
@@ -857,7 +883,7 @@
    ],
    "channel": "seeds",
    "first_seen": "2026-11-25 20:53:20",
-   "last_ok": "2026-12-24 02:51:28",
+   "last_ok": "2026-12-25 02:31:09",
    "fail_streak": 0,
    "score": 49
   },
@@ -870,20 +896,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-11-26 09:20:52",
-   "last_ok": "2026-12-24 02:51:28",
-   "fail_streak": 0,
-   "score": 48
-  },
-  {
-   "id": "auto_dxawigithubio_368a78",
-   "name": "dxawi.github.io/0/0.json",
-   "type": "single",
-   "urls": [
-    "https://dxawi.github.io/0/0.json"
-   ],
-   "channel": "github",
-   "first_seen": "2026-11-26 09:20:52",
-   "last_ok": "2026-12-24 02:51:28",
+   "last_ok": "2026-12-25 02:31:09",
    "fail_streak": 0,
    "score": 48
   },
@@ -896,9 +909,22 @@
    ],
    "channel": "seeds",
    "first_seen": "2026-11-25 20:53:20",
-   "last_ok": "2026-12-24 02:51:28",
+   "last_ok": "2026-12-25 02:31:09",
    "fail_streak": 0,
    "score": 48
+  },
+  {
+   "id": "auto_rawgithubuserc_83af72",
+   "name": "raw.githubusercontent.com/fenghao0/tvbox/main/config/tvbox-ok.js",
+   "type": "single",
+   "urls": [
+    "https://raw.githubusercontent.com/fenghao0/tvbox/main/config/tvbox-ok.json"
+   ],
+   "channel": "github",
+   "first_seen": "2026-12-02 18:29:07",
+   "last_ok": "2026-12-25 02:31:11",
+   "fail_streak": 0,
+   "score": 47
   },
   {
    "id": "auto_11405kstorespa_2dac32",
@@ -909,7 +935,7 @@
    ],
    "channel": "seeds",
    "first_seen": "2026-11-25 21:26:11",
-   "last_ok": "2026-12-24 02:51:28",
+   "last_ok": "2026-12-25 02:31:09",
    "fail_streak": 0,
    "score": 46
   },
@@ -922,7 +948,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-11-26 09:20:52",
-   "last_ok": "2026-12-24 02:51:28",
+   "last_ok": "2026-12-25 02:31:09",
    "fail_streak": 0,
    "score": 45
   },
@@ -935,7 +961,7 @@
    ],
    "channel": "web",
    "first_seen": "2026-12-18 01:50:30",
-   "last_ok": "2026-12-24 02:51:28",
+   "last_ok": "2026-12-25 02:31:09",
    "fail_streak": 0,
    "score": 43
   },
@@ -948,22 +974,9 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-01 09:32:43",
-   "last_ok": "2026-12-24 02:51:28",
+   "last_ok": "2026-12-25 02:31:11",
    "fail_streak": 0,
    "score": 43
-  },
-  {
-   "id": "auto_rawgithubuserc_83af72",
-   "name": "raw.githubusercontent.com/fenghao0/tvbox/main/config/tvbox-ok.js",
-   "type": "single",
-   "urls": [
-    "https://raw.githubusercontent.com/fenghao0/tvbox/main/config/tvbox-ok.json"
-   ],
-   "channel": "github",
-   "first_seen": "2026-12-02 18:29:07",
-   "last_ok": "2026-12-24 02:51:30",
-   "fail_streak": 0,
-   "score": 42
   },
   {
    "id": "auto_tvtop_a3222a",
@@ -974,7 +987,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-01 09:32:43",
-   "last_ok": "2026-12-24 02:51:28",
+   "last_ok": "2026-12-25 02:31:11",
    "fail_streak": 0,
    "score": 37
   },
@@ -987,7 +1000,20 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-02 18:29:07",
-   "last_ok": "2026-12-24 02:51:28",
+   "last_ok": "2026-12-25 02:31:11",
+   "fail_streak": 0,
+   "score": 37
+  },
+  {
+   "id": "auto_com_28d0a1",
+   "name": "影视仓.com/",
+   "type": "single",
+   "urls": [
+    "http://影视仓.com/"
+   ],
+   "channel": "web",
+   "first_seen": "2026-12-25 02:31:56",
+   "last_ok": "2026-12-25 02:31:56",
    "fail_streak": 0,
    "score": 37
   },
@@ -1000,7 +1026,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-11-25 20:53:20",
-   "last_ok": "2026-12-24 02:51:30",
+   "last_ok": "2026-12-25 02:31:11",
    "fail_streak": 0,
    "score": 36
   },
@@ -1013,20 +1039,7 @@
    ],
    "channel": "web",
    "first_seen": "2026-11-25 21:26:11",
-   "last_ok": "2026-12-24 02:51:30",
-   "fail_streak": 0,
-   "score": 36
-  },
-  {
-   "id": "auto_rawgithubuserc_e04efc",
-   "name": "raw.githubusercontent.com/looomix/TVbox-Configs/main/api/tvbox.j",
-   "type": "single",
-   "urls": [
-    "https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/tvbox.json"
-   ],
-   "channel": "github",
-   "first_seen": "2026-12-16 13:45:30",
-   "last_ok": "2026-12-24 02:51:33",
+   "last_ok": "2026-12-25 02:31:11",
    "fail_streak": 0,
    "score": 36
   },
@@ -1039,7 +1052,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-24 02:52:51",
-   "last_ok": "2026-12-24 02:52:51",
+   "last_ok": "2026-12-25 02:31:11",
    "fail_streak": 0,
    "score": 34
   },
@@ -1052,7 +1065,7 @@
    ],
    "channel": "seeds",
    "first_seen": "2026-11-26 07:26:52",
-   "last_ok": "2026-12-24 02:51:30",
+   "last_ok": "2026-12-25 02:31:11",
    "fail_streak": 0,
    "score": 33
   },
@@ -1065,7 +1078,7 @@
    ],
    "channel": "web",
    "first_seen": "2026-12-03 22:48:48",
-   "last_ok": "2026-12-24 02:51:30",
+   "last_ok": "2026-12-25 02:31:11",
    "fail_streak": 0,
    "score": 32,
    "expand": true
@@ -1079,7 +1092,7 @@
    ],
    "channel": "web",
    "first_seen": "2026-12-06 04:08:15",
-   "last_ok": "2026-12-24 02:51:30",
+   "last_ok": "2026-12-25 02:31:11",
    "fail_streak": 0,
    "score": 32,
    "expand": true
@@ -1093,7 +1106,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-24 02:52:51",
-   "last_ok": "2026-12-24 02:52:51",
+   "last_ok": "2026-12-25 02:31:11",
    "fail_streak": 0,
    "score": 30
   },
@@ -1106,7 +1119,7 @@
    ],
    "channel": "seeds",
    "first_seen": "2026-11-25 21:26:11",
-   "last_ok": "2026-12-24 02:51:30",
+   "last_ok": "2026-12-25 02:31:13",
    "fail_streak": 0,
    "score": 28
   },
@@ -1119,7 +1132,7 @@
    ],
    "channel": "seeds",
    "first_seen": "2026-11-25 21:26:11",
-   "last_ok": "2026-12-24 02:51:30",
+   "last_ok": "2026-12-25 02:31:13",
    "fail_streak": 0,
    "score": 27
   },
@@ -1132,7 +1145,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-01 09:32:43",
-   "last_ok": "2026-12-24 02:51:30",
+   "last_ok": "2026-12-25 02:31:13",
    "fail_streak": 0,
    "score": 26
   },
@@ -1145,22 +1158,9 @@
    ],
    "channel": "seeds",
    "first_seen": "2026-11-25 21:26:11",
-   "last_ok": "2026-12-24 02:51:30",
+   "last_ok": "2026-12-25 02:31:13",
    "fail_streak": 0,
    "score": 25
-  },
-  {
-   "id": "auto_homejundietop8_9f6c73",
-   "name": "home.jundie.top:81/top98.json",
-   "type": "single",
-   "urls": [
-    "http://home.jundie.top:81/top98.json"
-   ],
-   "channel": "seeds",
-   "first_seen": "2026-11-25 21:26:11",
-   "last_ok": "2026-12-24 02:51:30",
-   "fail_streak": 0,
-   "score": 24
   },
   {
    "id": "auto_479682415188_7b77da",
@@ -1171,7 +1171,7 @@
    ],
    "channel": "web",
    "first_seen": "2026-11-27 05:11:49",
-   "last_ok": "2026-12-24 02:51:30",
+   "last_ok": "2026-12-25 02:31:13",
    "fail_streak": 0,
    "score": 24
   },
@@ -1184,7 +1184,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-11-27 05:11:49",
-   "last_ok": "2026-12-24 02:51:33",
+   "last_ok": "2026-12-25 02:31:13",
    "fail_streak": 0,
    "score": 22,
    "expand": true
@@ -1198,9 +1198,9 @@
    ],
    "channel": "web",
    "first_seen": "2026-12-11 13:36:58",
-   "last_ok": "2026-12-24 02:51:33",
+   "last_ok": "2026-12-25 02:31:13",
    "fail_streak": 0,
-   "score": 21,
+   "score": 20,
    "expand": true
   },
   {
@@ -1212,7 +1212,7 @@
    ],
    "channel": "seeds",
    "first_seen": "2026-11-26 07:26:52",
-   "last_ok": "2026-12-24 02:51:33",
+   "last_ok": "2026-12-25 02:31:13",
    "fail_streak": 0,
    "score": 19
   },
@@ -1225,7 +1225,7 @@
    ],
    "channel": "web",
    "first_seen": "2026-12-19 01:33:56",
-   "last_ok": "2026-12-24 02:51:33",
+   "last_ok": "2026-12-25 02:31:13",
    "fail_streak": 0,
    "score": 18
   },
@@ -1238,7 +1238,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-11-27 05:11:49",
-   "last_ok": "2026-12-24 02:51:33",
+   "last_ok": "2026-12-25 02:31:13",
    "fail_streak": 0,
    "score": 16,
    "expand": true
@@ -1252,7 +1252,7 @@
    ],
    "channel": "web",
    "first_seen": "2026-11-25 21:26:11",
-   "last_ok": "2026-12-24 02:51:33",
+   "last_ok": "2026-12-25 02:31:13",
    "fail_streak": 0,
    "score": 15,
    "expand": true
@@ -1266,7 +1266,7 @@
    ],
    "channel": "web",
    "first_seen": "2026-11-25 21:40:31",
-   "last_ok": "2026-12-24 02:51:33",
+   "last_ok": "2026-12-25 02:31:18",
    "fail_streak": 0,
    "score": 15,
    "expand": true
@@ -1280,9 +1280,9 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-05 04:33:08",
-   "last_ok": "2026-12-24 02:51:33",
+   "last_ok": "2026-12-25 02:31:18",
    "fail_streak": 0,
-   "score": 14,
+   "score": 13,
    "expand": true
   },
   {
@@ -1294,7 +1294,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-01 09:32:43",
-   "last_ok": "2026-12-24 02:51:33",
+   "last_ok": "2026-12-25 02:31:18",
    "fail_streak": 0,
    "score": 12,
    "expand": true
@@ -1308,7 +1308,7 @@
    ],
    "channel": "web",
    "first_seen": "2026-12-03 22:48:48",
-   "last_ok": "2026-12-24 02:51:33",
+   "last_ok": "2026-12-25 02:31:18",
    "fail_streak": 0,
    "score": 9,
    "expand": true
@@ -1322,7 +1322,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-12 13:32:58",
-   "last_ok": "2026-12-24 02:51:33",
+   "last_ok": "2026-12-25 02:31:18",
    "fail_streak": 0,
    "score": 4
   },
@@ -1335,7 +1335,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-11-26 07:39:54",
-   "last_ok": "2026-12-24 02:51:33",
+   "last_ok": "2026-12-25 02:31:18",
    "fail_streak": 0,
    "score": 3,
    "expand": true
@@ -1349,7 +1349,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-11-26 07:39:54",
-   "last_ok": "2026-12-24 02:51:33",
+   "last_ok": "2026-12-25 02:31:18",
    "fail_streak": 0,
    "score": 3,
    "expand": true
@@ -1363,7 +1363,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-01 09:32:43",
-   "last_ok": "2026-12-24 02:51:33",
+   "last_ok": "2026-12-25 02:31:18",
    "fail_streak": 0,
    "score": 3
   },
@@ -1376,23 +1376,36 @@
    ],
    "channel": "web",
    "first_seen": "2026-12-18 01:50:30",
-   "last_ok": "2026-12-24 02:51:33",
+   "last_ok": "2026-12-25 02:31:18",
    "fail_streak": 0,
    "score": 3,
    "expand": true
   },
   {
-   "id": "auto_jihulabcom_4dccb4",
-   "name": "jihulab.com/jyqhkd1/kai/-/raw/main/机缘巧盒凯弟.json",
+   "id": "auto_dxawigithubio_368a78",
+   "name": "dxawi.github.io/0/0.json",
    "type": "single",
    "urls": [
-    "https://jihulab.com/jyqhkd1/kai/-/raw/main/机缘巧盒凯弟.json"
+    "https://dxawi.github.io/0/0.json"
+   ],
+   "channel": "github",
+   "first_seen": "2026-11-26 09:20:52",
+   "last_ok": "2026-12-24 02:51:28",
+   "fail_streak": 1,
+   "score": 48
+  },
+  {
+   "id": "auto_homejundietop8_9f6c73",
+   "name": "home.jundie.top:81/top98.json",
+   "type": "single",
+   "urls": [
+    "http://home.jundie.top:81/top98.json"
    ],
    "channel": "seeds",
-   "first_seen": "2026-11-25 20:53:20",
-   "last_ok": "2026-12-23 02:58:46",
+   "first_seen": "2026-11-25 21:26:11",
+   "last_ok": "2026-12-24 02:51:30",
    "fail_streak": 1,
-   "score": 63
+   "score": 24
   },
   {
    "id": "auto_rawgithubuserc_084d3c",
@@ -1404,10 +1417,10 @@
    "channel": "github",
    "first_seen": "2026-12-16 13:45:30",
    "last_ok": "2026-12-20 00:46:50",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "score": 65
   }
  ],
- "updated_at": "2026-12-24 02:52:51",
+ "updated_at": "2026-12-25 02:31:56",
  "note": "自动全网搜索发现并维护（scripts/discover.py）：新源自动纳入、失效源自动淘汰，无需人工维护。"
 }
