@@ -10,56 +10,6 @@
     "group": "短剧"
   },
   {
-    "key": "51原创短剧",
-    "name": "[成人]51原创短剧",
-    "type": 3,
-    "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/51%E5%8E%9F%E5%88%9B%E7%9F%AD%E5%89%A7.py",
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "group": "短剧"
-  },
-  {
-    "key": "短剧·涩涩·黄果 (1)",
-    "name": "[成人]短剧·涩涩·黄果 (1)",
-    "type": 3,
-    "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/%E7%9F%AD%E5%89%A7%C2%B7%E6%B6%A9%E6%B6%A9%C2%B7%E9%BB%84%E6%9E%9C%20%281%29.py",
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "group": "短剧"
-  },
-  {
-    "key": "聚合短剧_九合一",
-    "name": "[成人]聚合短剧_九合一",
-    "type": 3,
-    "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/%E8%81%9A%E5%90%88%E7%9F%AD%E5%89%A7_%E4%B9%9D%E5%90%88%E4%B8%80.py",
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "group": "短剧"
-  },
-  {
-    "key": "黄瓜短剧",
-    "name": "[成人]黄瓜短剧",
-    "type": 3,
-    "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/%E9%BB%84%E7%93%9C%E7%9F%AD%E5%89%A7.py",
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "group": "短剧"
-  },
-  {
-    "key": "[瑟]黄豆短剧",
-    "name": "[成人]黄豆短剧",
-    "type": 3,
-    "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/%5B%E7%91%9F%5D%E9%BB%84%E8%B1%86%E7%9F%AD%E5%89%A7.py",
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "group": "短剧"
-  },
-  {
     "key": "zpyp090",
     "name": "[短剧]51短剧🔞",
     "type": 3,
@@ -210,10 +160,30 @@
     "group": "短剧"
   },
   {
-    "key": "狂飙短剧",
-    "name": "🐬狂飙短剧.py｜🔞",
+    "key": "51短剧",
+    "name": "🦋 [成人短剧]51短剧.py｜🔞",
     "type": 3,
-    "api": "https://ghfast.top/https://raw.githubusercontent.com/uuy988/fgh998/refs/heads/main/py/狂飙短剧🔞.py",
+    "api": "https://lytvs.top/py/51duanju.py",
+    "ext": "",
+    "category": "福利",
+    "group": "短剧"
+  },
+  {
+    "key": "狂飙短剧",
+    "name": "🦋 [成人短剧]狂飙短剧.py｜🔞",
+    "type": 3,
+    "api": "https://lytvs.top/py/kuangbiaoduanju.py",
+    "ext": "",
+    "category": "福利",
+    "group": "短剧"
+  },
+  {
+    "key": "wddj",
+    "name": "🦋 [成人短剧]黄豆短剧.py 有🔞",
+    "type": 3,
+    "api": "https://lytvs.top/py/huangdouduanju.py",
+    "ext": "",
+    "category": "福利",
     "group": "短剧"
   },
   {
@@ -295,6 +265,20 @@
     "group": "其他"
   },
   {
+    "key": "5140283850236067573",
+    "name": "aliluya1977 [快]",
+    "type": 3,
+    "api": "https://github.mayx.eu.org/https://raw.githubusercontent.com/aliluya1977/TVBox/35b1b50ee77ee4e422fc2b9cb83ac0668016305e/xm.json",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": {
+      "health_score": 99.99,
+      "latency_ms": 13
+    },
+    "group": "其他"
+  },
+  {
     "key": "浴火社APP.py",
     "name": "浴火社APP(py)",
     "type": 3,
@@ -337,22 +321,22 @@
     "group": "其他"
   },
   {
-    "key": "drpy_js_pornhub",
-    "name": "Pornhub",
+    "key": "drpy_js_91porn",
+    "name": "91porn",
     "type": 3,
     "api": "https://raw.githubusercontent.com/Bensonliu666/tvbox-config/main/lib/drpy2_single.js",
-    "ext": "https://raw.githubusercontent.com/Bensonliu666/tvbox-config/main/js/drpy2/pornhub.js",
+    "ext": "https://raw.githubusercontent.com/Bensonliu666/tvbox-config/main/js/drpy2/91porn.js",
     "searchable": 1,
     "quickSearch": 1,
     "changeable": 1,
     "timeout": 60
   },
   {
-    "key": "drpy_js_91porn",
-    "name": "91porn",
+    "key": "drpy_js_pornhub",
+    "name": "Pornhub",
     "type": 3,
     "api": "https://raw.githubusercontent.com/Bensonliu666/tvbox-config/main/lib/drpy2_single.js",
-    "ext": "https://raw.githubusercontent.com/Bensonliu666/tvbox-config/main/js/drpy2/91porn.js",
+    "ext": "https://raw.githubusercontent.com/Bensonliu666/tvbox-config/main/js/drpy2/pornhub.js",
     "searchable": 1,
     "quickSearch": 1,
     "changeable": 1,
@@ -365,15 +349,6 @@
     "api": "https://91md.me/api.php/provide/vod/",
     "searchable": 1,
     "quickSearch": 0
-  },
-  {
-    "key": "*番号",
-    "name": "🔞番号[直连]",
-    "type": 1,
-    "api": "http://fhapi9.com/api.php/provide/vod/",
-    "searchable": 0,
-    "quickSearch": 0,
-    "filterable": 0
   },
   {
     "key": "zp100",
@@ -401,6 +376,15 @@
     "api": "https://shayuapi.com/api.php/Seacms/vod/at/xml/",
     "searchable": 1,
     "quickSearch": 1,
+    "filterable": 0
+  },
+  {
+    "key": "*番号",
+    "name": "🔞番号[直连]",
+    "type": 1,
+    "api": "http://fhapi9.com/api.php/provide/vod/",
+    "searchable": 0,
+    "quickSearch": 0,
     "filterable": 0
   },
   {
