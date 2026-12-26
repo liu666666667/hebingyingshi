@@ -154,5 +154,11 @@
     "name": "raw.githubusercontent.com/txtvv/txtv/main/tvbox/cang.json",
     "reason": "fail_streak",
     "last_ok": null
+  },
+  {
+    "key": "www.tvbox.org/cfg/tvbox.json",
+    "name": "www.tvbox.org/cfg/tvbox.json",
+    "reason": "image-spider",
+    "last_ok": null
   }
 ]
