@@ -10,56 +10,6 @@
     "group": "短剧"
   },
   {
-    "key": "51原创短剧",
-    "name": "[成人]51原创短剧",
-    "type": 3,
-    "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/51%E5%8E%9F%E5%88%9B%E7%9F%AD%E5%89%A7.py",
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "group": "短剧"
-  },
-  {
-    "key": "短剧·涩涩·黄果 (1)",
-    "name": "[成人]短剧·涩涩·黄果 (1)",
-    "type": 3,
-    "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/%E7%9F%AD%E5%89%A7%C2%B7%E6%B6%A9%E6%B6%A9%C2%B7%E9%BB%84%E6%9E%9C%20%281%29.py",
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "group": "短剧"
-  },
-  {
-    "key": "聚合短剧_九合一",
-    "name": "[成人]聚合短剧_九合一",
-    "type": 3,
-    "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/%E8%81%9A%E5%90%88%E7%9F%AD%E5%89%A7_%E4%B9%9D%E5%90%88%E4%B8%80.py",
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "group": "短剧"
-  },
-  {
-    "key": "黄瓜短剧",
-    "name": "[成人]黄瓜短剧",
-    "type": 3,
-    "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/%E9%BB%84%E7%93%9C%E7%9F%AD%E5%89%A7.py",
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "group": "短剧"
-  },
-  {
-    "key": "[瑟]黄豆短剧",
-    "name": "[成人]黄豆短剧",
-    "type": 3,
-    "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/%5B%E7%91%9F%5D%E9%BB%84%E8%B1%86%E7%9F%AD%E5%89%A7.py",
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "group": "短剧"
-  },
-  {
     "key": "zpyp090",
     "name": "[短剧]51短剧🔞",
     "type": 3,
@@ -210,20 +160,6 @@
     "group": "短剧"
   },
   {
-    "key": "91dj",
-    "name": "📀91短剧🪜[🔞]",
-    "type": 3,
-    "api": "https://gh-proxy.org/raw.githubusercontent.com/natasha520/py/refs/heads/main/91%E7%9F%AD%E5%89%A7.py",
-    "group": "短剧"
-  },
-  {
-    "key": "青桔短剧",
-    "name": "📀青桔🪜[🔞]",
-    "type": 3,
-    "api": "https://gh-proxy.org/raw.githubusercontent.com/natasha520/py/refs/heads/main/%E9%9D%92%E6%A1%94%E7%9F%AD%E5%89%A7.py",
-    "group": "短剧"
-  },
-  {
     "key": "51短剧",
     "name": "🦋 [成人短剧]51短剧.py｜🔞",
     "type": 3,
@@ -303,11 +239,20 @@
     "quickSearch": 0
   },
   {
-    "key": "*乐播",
+    "key": "zp100",
     "name": "🔞乐播[直连]",
-    "type": 1,
-    "api": "https://lbapi9.com/api.php/provide/vod/",
+    "type": 0,
+    "api": "https://lbapi9.com/api.php/provide/vod/at/xml/",
     "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 0
+  },
+  {
+    "key": "*番号",
+    "name": "🔞番号[直连]",
+    "type": 1,
+    "api": "http://fhapi9.com/api.php/provide/vod/",
+    "searchable": 0,
     "quickSearch": 0,
     "filterable": 0
   },
@@ -328,15 +273,6 @@
     "api": "https://shayuapi.com/api.php/Seacms/vod/at/xml/",
     "searchable": 1,
     "quickSearch": 1,
-    "filterable": 0
-  },
-  {
-    "key": "*番号",
-    "name": "🔞番号[直连]",
-    "type": 1,
-    "api": "http://fhapi9.com/api.php/provide/vod/",
-    "searchable": 0,
-    "quickSearch": 0,
     "filterable": 0
   },
   {
@@ -424,15 +360,6 @@
     "name": "美少女 - NSFW",
     "type": 1,
     "api": "https://www.msnii.com/api/json.php",
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1
-  },
-  {
-    "key": "c007",
-    "name": "白嫖 - NSFW",
-    "type": 1,
-    "api": "https://www.kxgav.com/api/json.php",
     "searchable": 1,
     "quickSearch": 1,
     "filterable": 1
