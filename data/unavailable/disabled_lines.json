@@ -160,5 +160,11 @@
     "name": "www.tvbox.org/cfg/tvbox.json",
     "reason": "image-spider",
     "last_ok": null
+  },
+  {
+    "key": "raw.githubusercontent.com/tarynwyj/yingshicang-confi-self/main/multi-vod.json",
+    "name": "raw.githubusercontent.com/tarynwyj/yingshicang-confi-self/main/m",
+    "reason": "image-spider",
+    "last_ok": null
   }
 ]

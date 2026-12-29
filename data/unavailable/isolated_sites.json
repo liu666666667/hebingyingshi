@@ -217,7 +217,8 @@
     "searchable": 1,
     "quickSearch": 1,
     "changeable": 1,
-    "timeout": 60
+    "timeout": 60,
+    "jar": "https://raw.githubusercontent.com/Bensonliu666/tvbox-config/main/jar/spider.jar"
   },
   {
     "key": "drpy_js_pornhub",
@@ -228,7 +229,8 @@
     "searchable": 1,
     "quickSearch": 1,
     "changeable": 1,
-    "timeout": 60
+    "timeout": 60,
+    "jar": "https://raw.githubusercontent.com/Bensonliu666/tvbox-config/main/jar/spider.jar"
   },
   {
     "key": "*91麻豆",
@@ -248,15 +250,6 @@
     "filterable": 0
   },
   {
-    "key": "*番号",
-    "name": "🔞番号[直连]",
-    "type": 1,
-    "api": "http://fhapi9.com/api.php/provide/vod/",
-    "searchable": 0,
-    "quickSearch": 0,
-    "filterable": 0
-  },
-  {
     "key": "大地采集",
     "name": "🔞大地av[直连]",
     "type": 0,
@@ -273,6 +266,15 @@
     "api": "https://shayuapi.com/api.php/Seacms/vod/at/xml/",
     "searchable": 1,
     "quickSearch": 1,
+    "filterable": 0
+  },
+  {
+    "key": "*番号",
+    "name": "🔞番号[直连]",
+    "type": 1,
+    "api": "http://fhapi9.com/api.php/provide/vod/",
+    "searchable": 0,
+    "quickSearch": 0,
     "filterable": 0
   },
   {
