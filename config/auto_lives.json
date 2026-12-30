@@ -9,9 +9,9 @@
    ],
    "channel": "github",
    "first_seen": "2026-11-26 09:20:52",
-   "last_ok": "2026-12-30 03:47:09",
+   "last_ok": "2026-12-31 03:15:41",
    "fail_streak": 0,
-   "score": 11128
+   "score": 11201
   },
   {
    "id": "auto_rawgithubuserc_ae7bb8",
@@ -22,9 +22,9 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-25 02:31:56",
-   "last_ok": "2026-12-30 03:47:09",
+   "last_ok": "2026-12-31 03:15:41",
    "fail_streak": 0,
-   "score": 11128
+   "score": 11201
   },
   {
    "id": "auto_rawgithubuserc_fab9e0",
@@ -35,9 +35,9 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-28 01:57:11",
-   "last_ok": "2026-12-30 03:47:09",
+   "last_ok": "2026-12-31 03:15:41",
    "fail_streak": 0,
-   "score": 2643
+   "score": 2608
   },
   {
    "id": "auto_rawgithubuserc_6a486d",
@@ -48,7 +48,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-11-26 09:20:52",
-   "last_ok": "2026-12-30 03:47:09",
+   "last_ok": "2026-12-31 03:15:41",
    "fail_streak": 0,
    "score": 2196
   },
@@ -61,7 +61,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-11-27 05:11:49",
-   "last_ok": "2026-12-30 03:47:09",
+   "last_ok": "2026-12-31 03:15:41",
    "fail_streak": 0,
    "score": 1999
   },
@@ -74,7 +74,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-11-26 09:20:52",
-   "last_ok": "2026-12-30 03:47:09",
+   "last_ok": "2026-12-31 03:15:41",
    "fail_streak": 0,
    "score": 1955
   },
@@ -87,7 +87,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-11-26 07:26:52",
-   "last_ok": "2026-12-30 03:47:09",
+   "last_ok": "2026-12-31 03:15:41",
    "fail_streak": 0,
    "score": 1619
   },
@@ -100,7 +100,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-11-26 07:26:52",
-   "last_ok": "2026-12-30 03:47:09",
+   "last_ok": "2026-12-31 03:15:41",
    "fail_streak": 0,
    "score": 1303
   },
@@ -113,22 +113,9 @@
    ],
    "channel": "github",
    "first_seen": "2026-11-26 09:20:52",
-   "last_ok": "2026-12-30 03:47:09",
+   "last_ok": "2026-12-31 03:15:41",
    "fail_streak": 0,
    "score": 1226
-  },
-  {
-   "id": "auto_subottiptvcc_6fc005",
-   "name": "sub.ottiptv.cc/bililive.m3u",
-   "type": "live",
-   "urls": [
-    "https://sub.ottiptv.cc/bililive.m3u"
-   ],
-   "channel": "github",
-   "first_seen": "2026-12-01 09:32:43",
-   "last_ok": "2026-12-30 03:47:09",
-   "fail_streak": 0,
-   "score": 1222
   },
   {
    "id": "auto_subottiptvcc_cf1639",
@@ -139,9 +126,9 @@
    ],
    "channel": "github",
    "first_seen": "2026-11-26 09:20:52",
-   "last_ok": "2026-12-30 03:47:09",
+   "last_ok": "2026-12-31 03:15:41",
    "fail_streak": 0,
-   "score": 1004
+   "score": 977
   },
   {
    "id": "auto_subottiptvcc_56b6a9",
@@ -152,9 +139,9 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-01 09:32:43",
-   "last_ok": "2026-12-30 03:47:09",
+   "last_ok": "2026-12-31 03:15:41",
    "fail_streak": 0,
-   "score": 923
+   "score": 921
   },
   {
    "id": "auto_rawgithubuserc_e46cd3",
@@ -165,7 +152,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-01 09:32:43",
-   "last_ok": "2026-12-30 03:47:09",
+   "last_ok": "2026-12-31 03:15:43",
    "fail_streak": 0,
    "score": 862
   },
@@ -178,7 +165,7 @@
    ],
    "channel": "web",
    "first_seen": "2026-12-25 02:31:56",
-   "last_ok": "2026-12-30 03:47:09",
+   "last_ok": "2026-12-31 03:15:43",
    "fail_streak": 0,
    "score": 723
   },
@@ -191,9 +178,22 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-25 02:31:56",
-   "last_ok": "2026-12-30 03:47:09",
+   "last_ok": "2026-12-31 03:15:43",
    "fail_streak": 0,
-   "score": 609
+   "score": 632
+  },
+  {
+   "id": "auto_subottiptvcc_bb60e8",
+   "name": "sub.ottiptv.cc/yylunbo.m3u",
+   "type": "live",
+   "urls": [
+    "https://sub.ottiptv.cc/yylunbo.m3u"
+   ],
+   "channel": "github",
+   "first_seen": "2026-12-01 09:32:43",
+   "last_ok": "2026-12-31 03:15:43",
+   "fail_streak": 0,
+   "score": 546
   },
   {
    "id": "auto_rawgithubuserc_f83ec4",
@@ -204,7 +204,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-11-26 07:39:54",
-   "last_ok": "2026-12-30 03:47:09",
+   "last_ok": "2026-12-31 03:15:43",
    "fail_streak": 0,
    "score": 473
   },
@@ -217,9 +217,22 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-01 09:32:43",
-   "last_ok": "2026-12-30 03:47:09",
+   "last_ok": "2026-12-31 03:15:43",
    "fail_streak": 0,
-   "score": 403
+   "score": 389
+  },
+  {
+   "id": "auto_subottiptvcc_6fc005",
+   "name": "sub.ottiptv.cc/bililive.m3u",
+   "type": "live",
+   "urls": [
+    "https://sub.ottiptv.cc/bililive.m3u"
+   ],
+   "channel": "github",
+   "first_seen": "2026-12-01 09:32:43",
+   "last_ok": "2026-12-31 03:15:41",
+   "fail_streak": 0,
+   "score": 324
   },
   {
    "id": "auto_ysctengxuntaob_e90d22",
@@ -230,9 +243,9 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-10 10:42:39",
-   "last_ok": "2026-12-30 03:47:09",
+   "last_ok": "2026-12-31 03:15:43",
    "fail_streak": 0,
-   "score": 336
+   "score": 315
   },
   {
    "id": "auto_rawgithubuserc_591520",
@@ -243,7 +256,7 @@
    ],
    "channel": "github",
    "first_seen": "2026-12-02 18:29:07",
-   "last_ok": "2026-12-30 03:47:09",
+   "last_ok": "2026-12-31 03:15:43",
    "fail_streak": 0,
    "score": 97
   },
@@ -256,24 +269,11 @@
    ],
    "channel": "web",
    "first_seen": "2026-11-25 20:53:20",
-   "last_ok": "2026-12-30 03:47:09",
+   "last_ok": "2026-12-31 03:15:43",
    "fail_streak": 0,
    "score": 24
-  },
-  {
-   "id": "auto_subottiptvcc_bb60e8",
-   "name": "sub.ottiptv.cc/yylunbo.m3u",
-   "type": "live",
-   "urls": [
-    "https://sub.ottiptv.cc/yylunbo.m3u"
-   ],
-   "channel": "github",
-   "first_seen": "2026-12-01 09:32:43",
-   "last_ok": "2026-12-29 06:11:28",
-   "fail_streak": 1,
-   "score": 543
   }
  ],
- "updated_at": "2026-12-30 03:47:27",
+ "updated_at": "2026-12-31 03:16:16",
  "note": "自动全网搜索发现并维护（scripts/discover.py）：新源自动纳入、失效源自动淘汰，无需人工维护。"
 }
