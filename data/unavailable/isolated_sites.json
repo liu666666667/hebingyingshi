@@ -1,15 +1,5 @@
 [
   {
-    "key": "ai_baidu",
-    "name": "🔞AI┃百度ai短剧",
-    "type": 1,
-    "api": "https://api.apibdzy.com/api.php/provide/vod",
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "group": "短剧"
-  },
-  {
     "key": "zpyp006",
     "name": "2048成人短剧",
     "type": 3,
@@ -170,6 +160,27 @@
     "group": "短剧"
   },
   {
+    "key": "91dj",
+    "name": "📀91短剧🪜[🔞]",
+    "type": 3,
+    "api": "https://gh-proxy.org/raw.githubusercontent.com/natasha520/py/refs/heads/main/91%E7%9F%AD%E5%89%A7.py",
+    "group": "短剧"
+  },
+  {
+    "key": "青桔短剧",
+    "name": "📀青桔🪜[🔞]",
+    "type": 3,
+    "api": "https://gh-proxy.org/raw.githubusercontent.com/natasha520/py/refs/heads/main/%E9%9D%92%E6%A1%94%E7%9F%AD%E5%89%A7.py",
+    "group": "短剧"
+  },
+  {
+    "key": "hgdj",
+    "name": "📀黄果🪜[🔞]",
+    "type": 3,
+    "api": "https://gh-proxy.org/raw.githubusercontent.com/natasha520/py/refs/heads/main/%E9%BB%84%E6%9E%9C%E7%9F%AD%E5%89%A7.py",
+    "group": "短剧"
+  },
+  {
     "key": "51短剧",
     "name": "🦋 [成人短剧]51短剧.py｜🔞",
     "type": 3,
@@ -222,7 +233,7 @@
     "key": "5140283850236067573",
     "name": "aliluya1977 [快]",
     "type": 3,
-    "api": "https://git.820828.xyz/https://raw.githubusercontent.com/aliluya1977/TVBox/35b1b50ee77ee4e422fc2b9cb83ac0668016305e/xm.json",
+    "api": "https://gh.acmsz.top/https://raw.githubusercontent.com/aliluya1977/TVBox/35b1b50ee77ee4e422fc2b9cb83ac0668016305e/xm.json",
     "searchable": 1,
     "quickSearch": 1,
     "filterable": 1,
@@ -255,29 +266,21 @@
     "timeout": 60
   },
   {
-    "key": "zp100",
+    "key": "*乐播",
     "name": "🔞乐播[直连]",
-    "type": 0,
-    "api": "https://lbapi9.com/api.php/provide/vod/at/xml/",
+    "type": 1,
+    "api": "https://lbapi9.com/api.php/provide/vod/",
     "searchable": 1,
-    "quickSearch": 1,
+    "quickSearch": 0,
     "filterable": 0
   },
   {
-    "key": "*91麻豆",
-    "name": "*91麻豆[直连]",
-    "type": 1,
-    "api": "https://91md.me/api.php/provide/vod/",
+    "key": "zp128",
+    "name": "🔞鲨鱼影视[直连]",
+    "type": 0,
+    "api": "https://shayuapi.com/api.php/Seacms/vod/at/xml/",
     "searchable": 1,
-    "quickSearch": 0
-  },
-  {
-    "key": "*番号",
-    "name": "🔞番号[直连]",
-    "type": 1,
-    "api": "http://fhapi9.com/api.php/provide/vod/",
-    "searchable": 0,
-    "quickSearch": 0,
+    "quickSearch": 1,
     "filterable": 0
   },
   {
@@ -291,13 +294,21 @@
     "filterable": 0
   },
   {
-    "key": "zp128",
-    "name": "🔞鲨鱼影视[直连]",
-    "type": 0,
-    "api": "https://shayuapi.com/api.php/Seacms/vod/at/xml/",
-    "searchable": 1,
-    "quickSearch": 1,
+    "key": "*番号",
+    "name": "🔞番号[直连]",
+    "type": 1,
+    "api": "http://fhapi9.com/api.php/provide/vod/",
+    "searchable": 0,
+    "quickSearch": 0,
     "filterable": 0
+  },
+  {
+    "key": "*91麻豆",
+    "name": "*91麻豆[直连]",
+    "type": 1,
+    "api": "https://91md.me/api.php/provide/vod/",
+    "searchable": 1,
+    "quickSearch": 0
   },
   {
     "key": "c017",
@@ -369,6 +380,17 @@
     "type": 3,
     "api": "https://clun.top/py/18.py",
     "ext": {}
+  },
+  {
+    "key": "91mdme-1092",
+    "name": "麻豆   采集",
+    "type": 1,
+    "api": "https://91md.me/api.php/provide/vod",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": "",
+    "group": "综合"
   },
   {
     "key": "c003",
